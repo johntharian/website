@@ -1,0 +1,132 @@
+<div id="sideContainer" class="side-container">
+    {{ if eq .Title .Site.Title}}
+    <a class="a-block nav-head active" href="{{ "" | absLangURL }}">
+    {{ else }}
+    <a class="a-block nav-head false" href="{{ "" | absLangURL }}">
+    {{ end }}
+        <div class="nav-title">
+            {{.Site.Title}}
+        </div>
+        {{ with .Site.Params.subtitle }}
+        <div class="nav-subtitle">
+            {{.}}
+        </div>
+        {{ end }}
+    </a>
+
+    <div class="nav-link-list">
+        {{ $current := .RelPermalink | absLangURL }}
+        {{ range .Site.Menus.main }}
+            {{$actived := "false"}}
+            {{if hasPrefix  $current (.URL|absLangURL)}}
+                {{$actived = "active"}}
+            {{end}}
+            {{ if .HasChildren }}
+            <div class="a-block nav-link-item {{$actived}}" v-on:click="isHidden = !isHidden">
+                {{ .Name }}
+                <div class="nav-link-subitem" v-if="!isHidden">
+                    {{ range .Children }}
+                    <li><a href="{{ .URL }}"> {{ .Name }}</a></li>
+                    {{ end }}
+                </div>
+            </div>
+            {{ else }}
+            <a class="a-block nav-link-item {{ $actived }}" href="{{ .URL }}">
+                {{ .Name }}
+            </a>
+            {{ end }}
+        {{ end }}
+
+        <!-- Contact Information Section -->
+        <!-- <div class="contact-section">
+            <div class="contact-title">Get in Touch</div>
+            <div class="contact-links">
+                <a href="mailto:johntharian@gmail.com" class="contact-link" title="Email">
+                    <i class="fas fa-envelope"></i>
+                    <span>johntharian@gmail.com</span>
+                </a>
+                <a href="https://linkedin.com/in/johntharian" target="_blank" rel="noopener" class="contact-link" title="LinkedIn">
+                    <i class="fab fa-linkedin"></i>
+                    <span>johntharian</span>
+                </a>
+                <a href="https://github.com/johntharian" target="_blank" rel="noopener" class="contact-link" title="GitHub">
+                    <i class="fab fa-github"></i>
+                    <span>johntharian</span>
+                </a>
+            </div>
+        </div> -->
+    </div>
+
+    <div class="nav-footer">
+        {{partial "copyright.html" .}}
+    </div>
+</div>
+
+<style>
+/* Contact Section Styling */
+.contact-section {
+    margin-top: 2rem;
+    padding: 1rem 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.contact-title {
+    font-size: 1rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+    color: #2c3e50;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.contact-links {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+}
+
+.contact-link {
+    display: flex;
+    align-items: center;
+    color: #4a5568;
+    text-decoration: none;
+    padding: 0.5rem 0.75rem;
+    border-radius: 4px;
+    transition: all 0.2s ease;
+}
+
+.contact-link:hover {
+    background-color: rgba(0, 0, 0, 0.05);
+    color: #2c3e50;
+    transform: translateX(3px);
+}
+
+.contact-link i {
+    width: 20px;
+    margin-right: 10px;
+    text-align: center;
+    color: #4a5568;
+}
+
+.contact-link span {
+    font-size: 0.9rem;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .contact-section {
+        padding: 0.5rem 0;
+    }
+    
+    .contact-link {
+        padding: 0.4rem 0.5rem;
+    }
+    
+    .contact-link span {
+        font-size: 0.85rem;
+    }
+}
+</style>

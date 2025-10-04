@@ -1,0 +1,236 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Tags on John Tharian</title>
+    <link>https://yourdomain.com/tags/</link>
+    <description>Recent content in Tags on John Tharian</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Fri, 03 Oct 2025 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://yourdomain.com/tags/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Golang</title>
+      <link>https://yourdomain.com/tags/golang/</link>
+      <pubDate>Fri, 03 Oct 2025 00:00:00 +0000</pubDate>
+      <guid>https://yourdomain.com/tags/golang/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Playwright</title>
+      <link>https://yourdomain.com/tags/playwright/</link>
+      <pubDate>Fri, 03 Oct 2025 00:00:00 +0000</pubDate>
+      <guid>https://yourdomain.com/tags/playwright/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Real-Time</title>
+      <link>https://yourdomain.com/tags/real-time/</link>
+      <pubDate>Fri, 03 Oct 2025 00:00:00 +0000</pubDate>
+      <guid>https://yourdomain.com/tags/real-time/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Remote-Desktop</title>
+      <link>https://yourdomain.com/tags/remote-desktop/</link>
+      <pubDate>Fri, 03 Oct 2025 00:00:00 +0000</pubDate>
+      <guid>https://yourdomain.com/tags/remote-desktop/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Web-Development</title>
+      <link>https://yourdomain.com/tags/web-development/</link>
+      <pubDate>Fri, 03 Oct 2025 00:00:00 +0000</pubDate>
+      <guid>https://yourdomain.com/tags/web-development/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Webrtc</title>
+      <link>https://yourdomain.com/tags/webrtc/</link>
+      <pubDate>Fri, 03 Oct 2025 00:00:00 +0000</pubDate>
+      <guid>https://yourdomain.com/tags/webrtc/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>AI</title>
+      <link>https://yourdomain.com/tags/ai/</link>
+      <pubDate>Wed, 11 Oct 2023 00:00:00 +0000</pubDate>
+      <guid>https://yourdomain.com/tags/ai/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>CLIP</title>
+      <link>https://yourdomain.com/tags/clip/</link>
+      <pubDate>Wed, 11 Oct 2023 00:00:00 +0000</pubDate>
+      <guid>https://yourdomain.com/tags/clip/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Computer Vision</title>
+      <link>https://yourdomain.com/tags/computer-vision/</link>
+      <pubDate>Wed, 11 Oct 2023 00:00:00 +0000</pubDate>
+      <guid>https://yourdomain.com/tags/computer-vision/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>FastAPI</title>
+      <link>https://yourdomain.com/tags/fastapi/</link>
+      <pubDate>Wed, 11 Oct 2023 00:00:00 +0000</pubDate>
+      <guid>https://yourdomain.com/tags/fastapi/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Google Drive API</title>
+      <link>https://yourdomain.com/tags/google-drive-api/</link>
+      <pubDate>Wed, 11 Oct 2023 00:00:00 +0000</pubDate>
+      <guid>https://yourdomain.com/tags/google-drive-api/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>MongoDB</title>
+      <link>https://yourdomain.com/tags/mongodb/</link>
+      <pubDate>Wed, 11 Oct 2023 00:00:00 +0000</pubDate>
+      <guid>https://yourdomain.com/tags/mongodb/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Node.js</title>
+      <link>https://yourdomain.com/tags/node.js/</link>
+      <pubDate>Wed, 11 Oct 2023 00:00:00 +0000</pubDate>
+      <guid>https://yourdomain.com/tags/node.js/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Python</title>
+      <link>https://yourdomain.com/tags/python/</link>
+      <pubDate>Wed, 11 Oct 2023 00:00:00 +0000</pubDate>
+      <guid>https://yourdomain.com/tags/python/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>React</title>
+      <link>https://yourdomain.com/tags/react/</link>
+      <pubDate>Wed, 11 Oct 2023 00:00:00 +0000</pubDate>
+      <guid>https://yourdomain.com/tags/react/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Audio-Analysis</title>
+      <link>https://yourdomain.com/tags/audio-analysis/</link>
+      <pubDate>Thu, 13 Oct 2022 00:00:00 +0000</pubDate>
+      <guid>https://yourdomain.com/tags/audio-analysis/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Deep-Learning</title>
+      <link>https://yourdomain.com/tags/deep-learning/</link>
+      <pubDate>Thu, 13 Oct 2022 00:00:00 +0000</pubDate>
+      <guid>https://yourdomain.com/tags/deep-learning/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Edge-Computing</title>
+      <link>https://yourdomain.com/tags/edge-computing/</link>
+      <pubDate>Thu, 13 Oct 2022 00:00:00 +0000</pubDate>
+      <guid>https://yourdomain.com/tags/edge-computing/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Machine-Learning</title>
+      <link>https://yourdomain.com/tags/machine-learning/</link>
+      <pubDate>Thu, 13 Oct 2022 00:00:00 +0000</pubDate>
+      <guid>https://yourdomain.com/tags/machine-learning/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Speech-Processing</title>
+      <link>https://yourdomain.com/tags/speech-processing/</link>
+      <pubDate>Thu, 13 Oct 2022 00:00:00 +0000</pubDate>
+      <guid>https://yourdomain.com/tags/speech-processing/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Tensorflow</title>
+      <link>https://yourdomain.com/tags/tensorflow/</link>
+      <pubDate>Thu, 13 Oct 2022 00:00:00 +0000</pubDate>
+      <guid>https://yourdomain.com/tags/tensorflow/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Tinyml</title>
+      <link>https://yourdomain.com/tags/tinyml/</link>
+      <pubDate>Thu, 13 Oct 2022 00:00:00 +0000</pubDate>
+      <guid>https://yourdomain.com/tags/tinyml/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>AI/ML</title>
+      <link>https://yourdomain.com/tags/ai/ml/</link>
+      <pubDate>Fri, 29 Jan 2021 00:00:00 +0000</pubDate>
+      <guid>https://yourdomain.com/tags/ai/ml/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Arduino</title>
+      <link>https://yourdomain.com/tags/arduino/</link>
+      <pubDate>Fri, 29 Jan 2021 00:00:00 +0000</pubDate>
+      <guid>https://yourdomain.com/tags/arduino/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>IoT</title>
+      <link>https://yourdomain.com/tags/iot/</link>
+      <pubDate>Fri, 29 Jan 2021 00:00:00 +0000</pubDate>
+      <guid>https://yourdomain.com/tags/iot/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Mobile App</title>
+      <link>https://yourdomain.com/tags/mobile-app/</link>
+      <pubDate>Fri, 29 Jan 2021 00:00:00 +0000</pubDate>
+      <guid>https://yourdomain.com/tags/mobile-app/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Renewable Energy</title>
+      <link>https://yourdomain.com/tags/renewable-energy/</link>
+      <pubDate>Fri, 29 Jan 2021 00:00:00 +0000</pubDate>
+      <guid>https://yourdomain.com/tags/renewable-energy/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Sustainability</title>
+      <link>https://yourdomain.com/tags/sustainability/</link>
+      <pubDate>Fri, 29 Jan 2021 00:00:00 +0000</pubDate>
+      <guid>https://yourdomain.com/tags/sustainability/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Waste Management</title>
+      <link>https://yourdomain.com/tags/waste-management/</link>
+      <pubDate>Fri, 29 Jan 2021 00:00:00 +0000</pubDate>
+      <guid>https://yourdomain.com/tags/waste-management/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Emergency Systems</title>
+      <link>https://yourdomain.com/tags/emergency-systems/</link>
+      <pubDate>Sun, 09 Feb 2020 00:00:00 +0000</pubDate>
+      <guid>https://yourdomain.com/tags/emergency-systems/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Hardware</title>
+      <link>https://yourdomain.com/tags/hardware/</link>
+      <pubDate>Sun, 09 Feb 2020 00:00:00 +0000</pubDate>
+      <guid>https://yourdomain.com/tags/hardware/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>LoRa</title>
+      <link>https://yourdomain.com/tags/lora/</link>
+      <pubDate>Sun, 09 Feb 2020 00:00:00 +0000</pubDate>
+      <guid>https://yourdomain.com/tags/lora/</guid>
+      <description></description>
+    </item>
+  </channel>
+</rss>

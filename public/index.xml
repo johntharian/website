@@ -1,0 +1,1004 @@
+<?xml-stylesheet href="/rss.xsl" type="text/xsl"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>John Tharian</title>
+    <link>https://yourdomain.com/</link>
+    <description>Recent content on John Tharian</description>
+    <generator>Hugo -- gohugo.io</generator>
+    <language>en-us</language>
+    <lastBuildDate>Fri, 03 Oct 2025 00:00:00 +0000</lastBuildDate>
+    
+        <atom:link href="https://yourdomain.com/index.xml" rel="self" type="application/rss+xml" />
+    
+    
+    
+    
+    
+        <item>
+        <title>Image Search for Google Drive</title>
+        <link>https://yourdomain.com/projects/image-search-google-drive/</link>
+        <pubDate>Wed, 11 Oct 2023 00:00:00 +0000</pubDate>
+        
+        <guid>https://yourdomain.com/projects/image-search-google-drive/</guid>
+        <description>John Tharian https://yourdomain.com/projects/image-search-google-drive/ -&lt;h2 id=&#34;overview&#34;&gt;Overview&lt;/h2&gt;
+&lt;p&gt;Image Search for Google Drive is a semantic image search application that helps users find images in their Google Drive using natural language descriptions. It was born out of a personal need to search through thousands of unorganized photos by content rather than filenames or tags.&lt;/p&gt;
+&lt;h2 id=&#34;-motivation&#34;&gt;🎯 Motivation&lt;/h2&gt;
+&lt;p&gt;This project was born out of a personal need. Like many people, I had accumulated thousands of images in my Google Drive over the years, especially from my high school days. As I switched between mobile devices, I kept backing up these images, but never took the time to organize them properly.&lt;/p&gt;
+&lt;p&gt;The problem became clear when I wanted to find specific photos, I could remember the content and context of the images, but had no idea about the filenames or exact locations. Manually scrolling through years of photos was time consuming and frustrating.&lt;/p&gt;
+&lt;p&gt;That&amp;rsquo;s when I decided to build this, a way to search through my Google Drive images using natural language descriptions of what I remember about them. Now, instead of relying on filenames or tags, I can simply describe what I&amp;rsquo;m looking for and find those memories instantly.&lt;/p&gt;
+&lt;h2 id=&#34;use-cases&#34;&gt;Use Cases&lt;/h2&gt;
+&lt;h3 id=&#34;personal-image-library&#34;&gt;Personal Image Library&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Find specific photos using natural language descriptions&lt;/li&gt;
+&lt;li&gt;Search for images when you remember the content but not the filename&lt;/li&gt;
+&lt;li&gt;Organize and retrieve personal photo collections&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;creative-projects&#34;&gt;Creative Projects&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Quickly find reference images for design work&lt;/li&gt;
+&lt;li&gt;Search for images based on visual style or content&lt;/li&gt;
+&lt;li&gt;Manage and discover assets for creative projects&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;e-commerce--product-management&#34;&gt;E-commerce &amp;amp; Product Management&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Search product images by visual attributes&lt;/li&gt;
+&lt;li&gt;Find similar product images in your catalog&lt;/li&gt;
+&lt;li&gt;Organize and retrieve product photos efficiently&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;research--education&#34;&gt;Research &amp;amp; Education&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Search through image datasets using natural language&lt;/li&gt;
+&lt;li&gt;Find visual examples for teaching materials&lt;/li&gt;
+&lt;li&gt;Discover connections between different visual concepts&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;key-features&#34;&gt;Key Features&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;🖼️ &lt;strong&gt;Semantic Image Search&lt;/strong&gt;: Find images using natural language descriptions&lt;/li&gt;
+&lt;li&gt;🤖 &lt;strong&gt;AI-Powered Understanding&lt;/strong&gt;: Advanced visual understanding of image content&lt;/li&gt;
+&lt;li&gt;🔍 &lt;strong&gt;Fast &amp;amp; Accurate&lt;/strong&gt;: Quick search results with relevant matches&lt;/li&gt;
+&lt;li&gt;🔒 &lt;strong&gt;Secure&lt;/strong&gt;: Google OAuth authentication for secure access&lt;/li&gt;
+&lt;li&gt;📱 &lt;strong&gt;Responsive Design&lt;/strong&gt;: Works seamlessly across all devices&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;technologies-used&#34;&gt;Technologies Used&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Frontend&lt;/strong&gt;: React, Material-UI, React Router&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Backend&lt;/strong&gt;:
+&lt;ul&gt;
+&lt;li&gt;Node.js with Express&lt;/li&gt;
+&lt;li&gt;Python with FastAPI (Alternative)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Database&lt;/strong&gt;: MongoDB&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;AI/ML&lt;/strong&gt;: CLIP/OpenAI CLIP for image-text similarity&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Search&lt;/strong&gt;: FAISS for efficient similarity search&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Authentication&lt;/strong&gt;: Google OAuth 2.0&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Cloud Services&lt;/strong&gt;: Google Drive API&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;how-it-works&#34;&gt;How It Works&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;Authentication&lt;/strong&gt;: Users sign in with their Google account&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Indexing&lt;/strong&gt;: The app scans and indexes images from Google Drive&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Search&lt;/strong&gt;: Users describe what they&amp;rsquo;re looking for in natural language&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Results&lt;/strong&gt;: The system returns visually similar images based on the description&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h3 id=&#34;system-architecture&#34;&gt;System Architecture&lt;/h3&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;div style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;
+&lt;table style=&#34;border-spacing:0;padding:0;margin:0;border:0;&#34;&gt;&lt;tr&gt;&lt;td style=&#34;vertical-align:top;padding:0;margin:0;border:0;&#34;&gt;
+&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code&gt;&lt;span style=&#34;white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f&#34;&gt; 1
+&lt;/span&gt;&lt;span style=&#34;white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f&#34;&gt; 2
+&lt;/span&gt;&lt;span style=&#34;white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f&#34;&gt; 3
+&lt;/span&gt;&lt;span style=&#34;white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f&#34;&gt; 4
+&lt;/span&gt;&lt;span style=&#34;white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f&#34;&gt; 5
+&lt;/span&gt;&lt;span style=&#34;white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f&#34;&gt; 6
+&lt;/span&gt;&lt;span style=&#34;white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f&#34;&gt; 7
+&lt;/span&gt;&lt;span style=&#34;white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f&#34;&gt; 8
+&lt;/span&gt;&lt;span style=&#34;white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f&#34;&gt; 9
+&lt;/span&gt;&lt;span style=&#34;white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f&#34;&gt;10
+&lt;/span&gt;&lt;span style=&#34;white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f&#34;&gt;11
+&lt;/span&gt;&lt;span style=&#34;white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f&#34;&gt;12
+&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;
+&lt;td style=&#34;vertical-align:top;padding:0;margin:0;border:0;;width:100%&#34;&gt;
+&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code class=&#34;language-fallback&#34; data-lang=&#34;fallback&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;┌─────────────────┐     ┌───────────────────┐     ┌──────────────────┐
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;│                 │     │                   │     │                  │
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;│  React          │◄───►│  Node.js/         │◄───►│  MongoDB         │
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;│  Frontend       │     │  FastAPI Backend  │     │  Database        │
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;│  (Material-UI)  │     │                   │     │  (Image Index)   │
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;└─────────────────┘     └─────────┬─────────┘     └──────────────────┘
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;                                  │
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;                                  ▼
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;                         ┌──────────────────┐
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;                         │ Google Drive API │
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;                         │  &amp;amp; OAuth         │
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;                         └──────────────────┘
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+&lt;/div&gt;
+&lt;/div&gt;&lt;h2 id=&#34;challenges--solutions&#34;&gt;Challenges &amp;amp; Solutions&lt;/h2&gt;
+&lt;h3 id=&#34;challenge-1-efficient-image-indexing&#34;&gt;Challenge 1: Efficient Image Indexing&lt;/h3&gt;
+&lt;p&gt;Indexing thousands of images while maintaining performance was challenging. We implemented a background processing queue to handle large volumes of images without affecting the user experience.&lt;/p&gt;
+&lt;h3 id=&#34;challenge-2-accurate-semantic-search&#34;&gt;Challenge 2: Accurate Semantic Search&lt;/h3&gt;
+&lt;p&gt;Achieving accurate search results required fine-tuning the CLIP model and implementing a hybrid search approach that combines visual and textual features.&lt;/p&gt;
+&lt;h3 id=&#34;challenge-3-real-time-updates&#34;&gt;Challenge 3: Real-time Updates&lt;/h3&gt;
+&lt;p&gt;Keeping the search index updated with new Google Drive contents was solved using webhooks and periodic synchronization.&lt;/p&gt;
+&lt;h2 id=&#34;what-i-learned&#34;&gt;What I Learned&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Advanced usage of Google Drive API for content management&lt;/li&gt;
+&lt;li&gt;Implementing semantic search with transformer-based models&lt;/li&gt;
+&lt;li&gt;Building scalable microservices with Node.js and FastAPI&lt;/li&gt;
+&lt;li&gt;Efficient image processing and feature extraction&lt;/li&gt;
+&lt;li&gt;Security best practices for OAuth and API integrations&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;future-improvements&#34;&gt;Future Improvements&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;input disabled=&#34;&#34; type=&#34;checkbox&#34;&gt; Add support for video content search&lt;/li&gt;
+&lt;li&gt;&lt;input disabled=&#34;&#34; type=&#34;checkbox&#34;&gt; Implement collaborative search spaces for teams&lt;/li&gt;
+&lt;li&gt;&lt;input disabled=&#34;&#34; type=&#34;checkbox&#34;&gt; Add advanced filtering options (date range, file type, etc.)&lt;/li&gt;
+&lt;li&gt;&lt;input disabled=&#34;&#34; type=&#34;checkbox&#34;&gt; Develop a mobile app for on-the-go searching&lt;/li&gt;
+&lt;li&gt;&lt;input disabled=&#34;&#34; type=&#34;checkbox&#34;&gt; Add support for multiple cloud storage providers&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;getting-started&#34;&gt;Getting Started&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;
+&lt;p&gt;Clone the repository:&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;div style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;
+&lt;table style=&#34;border-spacing:0;padding:0;margin:0;border:0;&#34;&gt;&lt;tr&gt;&lt;td style=&#34;vertical-align:top;padding:0;margin:0;border:0;&#34;&gt;
+&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code&gt;&lt;span style=&#34;white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f&#34;&gt;1
+&lt;/span&gt;&lt;span style=&#34;white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f&#34;&gt;2
+&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;
+&lt;td style=&#34;vertical-align:top;padding:0;margin:0;border:0;;width:100%&#34;&gt;
+&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;git clone https://github.com/johntharian/search
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;cd search
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+&lt;/div&gt;
+&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Set up environment variables in both &lt;code&gt;client/&lt;/code&gt; and &lt;code&gt;server/&lt;/code&gt; directories.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Install dependencies and start the development servers:&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;div style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;
+&lt;table style=&#34;border-spacing:0;padding:0;margin:0;border:0;&#34;&gt;&lt;tr&gt;&lt;td style=&#34;vertical-align:top;padding:0;margin:0;border:0;&#34;&gt;
+&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code&gt;&lt;span style=&#34;white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f&#34;&gt;1
+&lt;/span&gt;&lt;span style=&#34;white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f&#34;&gt;2
+&lt;/span&gt;&lt;span style=&#34;white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f&#34;&gt;3
+&lt;/span&gt;&lt;span style=&#34;white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f&#34;&gt;4
+&lt;/span&gt;&lt;span style=&#34;white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f&#34;&gt;5
+&lt;/span&gt;&lt;span style=&#34;white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f&#34;&gt;6
+&lt;/span&gt;&lt;span style=&#34;white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f&#34;&gt;7
+&lt;/span&gt;&lt;span style=&#34;white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f&#34;&gt;8
+&lt;/span&gt;&lt;span style=&#34;white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f&#34;&gt;9
+&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;
+&lt;td style=&#34;vertical-align:top;padding:0;margin:0;border:0;;width:100%&#34;&gt;
+&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#75715e&#34;&gt;# Frontend&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;cd client
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;npm install
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;npm start
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#75715e&#34;&gt;# Backend&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;cd ../server
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;npm install
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;npm run dev
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+&lt;/div&gt;
+&lt;/div&gt;&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;&lt;a href=&#34;https://github.com/johntharian/search&#34;&gt;View Project on GitHub&lt;/a&gt;&lt;/p&gt;
+- https://yourdomain.com/projects/image-search-google-drive/ - </description>
+        </item>
+    
+    
+    
+        <item>
+        <title>🎭 Automatic Speech Emotion Recognition using TinyML (AERSUT)</title>
+        <link>https://yourdomain.com/projects/emotion-recognition-tinyml/</link>
+        <pubDate>Thu, 13 Oct 2022 00:00:00 +0000</pubDate>
+        
+        <guid>https://yourdomain.com/projects/emotion-recognition-tinyml/</guid>
+        <description>John Tharian https://yourdomain.com/projects/emotion-recognition-tinyml/ -&lt;p&gt;&lt;a href=&#34;https://opensource.org/licenses/MIT&#34;&gt;&lt;img src=&#34;https://img.shields.io/badge/License-MIT-yellow.svg&#34; alt=&#34;License: MIT&#34;&gt;&lt;/a&gt;
+&lt;a href=&#34;https://www.python.org/downloads/&#34;&gt;&lt;img src=&#34;https://img.shields.io/badge/python-3.8+-blue.svg&#34; alt=&#34;Python 3.8+&#34;&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;h2 id=&#34;overview&#34;&gt;Overview&lt;/h2&gt;
+&lt;p&gt;AERSUT (Automatic Emotion Recognition System Using TinyML) is an advanced system that detects and analyzes emotions from speech signals using TinyML. The system classifies emotions into eight categories: surprise, neutral, disgust, fear, sad, calm, happy, and anger. The implementation focuses on running efficiently on resource-constrained devices while maintaining high accuracy.&lt;/p&gt;
+&lt;h2 id=&#34;-key-features&#34;&gt;🔑 Key Features&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Multi-emotion Classification&lt;/strong&gt;: Detects 8 distinct emotional states from speech&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Advanced Feature Extraction&lt;/strong&gt;: Utilizes MFCCs, Mel-spectrograms, ZCR, and RMS Energy&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Data Augmentation&lt;/strong&gt;: Implements noise addition, time stretching, and signal shifting&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;TinyML Integration&lt;/strong&gt;: Optimized for deployment on resource-constrained devices&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Dual-Model Approach&lt;/strong&gt;: Implements both CNN and CNN-LSTM architectures&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;High Accuracy&lt;/strong&gt;: Achieves up to 72% test accuracy on combined datasets&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;-system-architecture&#34;&gt;🏗️ System Architecture&lt;/h2&gt;
+&lt;h3 id=&#34;1-feature-extraction-pipeline&#34;&gt;1. Feature Extraction Pipeline&lt;/h3&gt;
+&lt;h4 id=&#34;a-mel-spectrograms&#34;&gt;A. Mel Spectrograms&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;Visual representation of speech&amp;rsquo;s temporal and spectral changes&lt;/li&gt;
+&lt;li&gt;Captures rich emotional features&lt;/li&gt;
+&lt;li&gt;Provides 2D feature maps for CNN processing&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h4 id=&#34;b-mel-frequency-cepstral-coefficients-mfccs&#34;&gt;B. Mel Frequency Cepstral Coefficients (MFCCs)&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;13 coefficients extracted per frame&lt;/li&gt;
+&lt;li&gt;Mel-scale transformation for human-like frequency perception&lt;/li&gt;
+&lt;li&gt;DCT for decorrelation of filter bank energies&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h4 id=&#34;c-additional-features&#34;&gt;C. Additional Features&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Zero Crossing Rate&lt;/strong&gt;: Measures signal noisiness and periodicity&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Root Mean Squared Energy&lt;/strong&gt;: Represents signal power over time&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;2-model-architectures&#34;&gt;2. Model Architectures&lt;/h3&gt;
+&lt;h4 id=&#34;a-cnn-model&#34;&gt;A. CNN Model&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Input&lt;/strong&gt;: MFCC features (13 coefficients × 130 frames)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Convolutional Blocks&lt;/strong&gt;: Multiple Conv1D layers with BatchNorm and ReLU&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Classification Head&lt;/strong&gt;: Dense layers with Dropout for regularization&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h4 id=&#34;b-cnn-lstm-model&#34;&gt;B. CNN-LSTM Model&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;Combines CNN for feature extraction with LSTM for temporal modeling&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Training&lt;/strong&gt;: 120 epochs with learning rate 0.00001&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Performance&lt;/strong&gt;: 96% training accuracy, 72% test accuracy&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;-performance-comparison&#34;&gt;📊 Performance Comparison&lt;/h2&gt;
+&lt;table&gt;
+  &lt;thead&gt;
+      &lt;tr&gt;
+          &lt;th&gt;Model&lt;/th&gt;
+          &lt;th&gt;Training Accuracy&lt;/th&gt;
+          &lt;th&gt;Test Accuracy&lt;/th&gt;
+      &lt;/tr&gt;
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+      &lt;tr&gt;
+          &lt;td&gt;CNN&lt;/td&gt;
+          &lt;td&gt;99%&lt;/td&gt;
+          &lt;td&gt;67%&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+          &lt;td&gt;CNN-LSTM&lt;/td&gt;
+          &lt;td&gt;96%&lt;/td&gt;
+          &lt;td&gt;72%&lt;/td&gt;
+      &lt;/tr&gt;
+  &lt;/tbody&gt;
+&lt;/table&gt;
+&lt;h2 id=&#34;-technical-implementation&#34;&gt;🛠️ Technical Implementation&lt;/h2&gt;
+&lt;h3 id=&#34;data-augmentation&#34;&gt;Data Augmentation&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Noise Injection&lt;/strong&gt;: Adding Gaussian noise to audio signals&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Time Stretching&lt;/strong&gt;: ±20% variation in speech rate&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Pitch Shifting&lt;/strong&gt;: Modulating pitch by ±3 semitones&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Time Shifting&lt;/strong&gt;: Randomly shifting audio in time&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;tinyml-deployment&#34;&gt;TinyML Deployment&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Optimized for edge deployment using TensorFlow Lite&lt;/li&gt;
+&lt;li&gt;Real-time emotion classification on resource-constrained devices&lt;/li&gt;
+&lt;li&gt;Efficient inference with minimal memory footprint&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;-dataset&#34;&gt;📚 Dataset&lt;/h2&gt;
+&lt;p&gt;The system uses a combination of two benchmark datasets:&lt;/p&gt;
+&lt;h3 id=&#34;1-ravdess-ryerson-audio-visual-database&#34;&gt;1. RAVDESS (Ryerson Audio-Visual Database)&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;1,440 speech samples&lt;/li&gt;
+&lt;li&gt;8 emotional states&lt;/li&gt;
+&lt;li&gt;24 professional actors&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;2-crema-d-crowd-sourced-emotional-multimodal-actors-dataset&#34;&gt;2. CREMA-D (Crowd-sourced Emotional Multimodal Actors Dataset)&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;7,442 audio clips&lt;/li&gt;
+&lt;li&gt;91 actors with diverse demographics&lt;/li&gt;
+&lt;li&gt;6 emotional states&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;challenges--solutions&#34;&gt;Challenges &amp;amp; Solutions&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;Challenge&lt;/strong&gt;: Model size was too large for edge devices&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Solution&lt;/strong&gt;: Implemented model quantization and pruning techniques&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;Challenge&lt;/strong&gt;: Limited training data for certain emotion classes&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Solution&lt;/strong&gt;: Used data augmentation and class weighting&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;Challenge&lt;/strong&gt;: Real-time performance on edge devices&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Solution&lt;/strong&gt;: Optimized model architecture and used TensorFlow Lite delegates&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id=&#34;what-i-learned&#34;&gt;What I Learned&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Techniques for optimizing deep learning models for edge devices&lt;/li&gt;
+&lt;li&gt;The importance of model quantization and pruning in TinyML&lt;/li&gt;
+&lt;li&gt;How to handle class imbalance in emotion recognition datasets&lt;/li&gt;
+&lt;li&gt;Best practices for deploying ML models on resource-constrained devices&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;future-improvements&#34;&gt;Future Improvements&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Implement face detection to focus only on facial regions&lt;/li&gt;
+&lt;li&gt;Add support for more nuanced emotion categories&lt;/li&gt;
+&lt;li&gt;Optimize for lower-power microcontrollers (e.g., ESP32)&lt;/li&gt;
+&lt;li&gt;Create a web interface for remote monitoring&lt;/li&gt;
+&lt;li&gt;Implement continuous learning to improve model accuracy over time&lt;/li&gt;
+&lt;/ul&gt;
+- https://yourdomain.com/projects/emotion-recognition-tinyml/ - </description>
+        </item>
+    
+    
+    
+        <item>
+        <title>🌍 LoRi - LoRa Based Emergency Communication System</title>
+        <link>https://yourdomain.com/projects/lori-emergency-communication/</link>
+        <pubDate>Sun, 09 Feb 2020 00:00:00 +0000</pubDate>
+        
+        <guid>https://yourdomain.com/projects/lori-emergency-communication/</guid>
+        <description>John Tharian https://yourdomain.com/projects/lori-emergency-communication/ -&lt;h2 id=&#34;overview&#34;&gt;Overview&lt;/h2&gt;
+&lt;p&gt;LoRi is an innovative Emergency Communication System (ECS) that leverages LoRa (Long Range) technology to provide reliable, long-range communication during disaster scenarios when traditional communication infrastructure is unavailable. It enables critical communication when it&amp;rsquo;s needed most.&lt;/p&gt;
+&lt;h2 id=&#34;-the-problem&#34;&gt;🎯 The Problem&lt;/h2&gt;
+&lt;p&gt;During emergencies and natural disasters, traditional communication networks often fail due to infrastructure damage or network congestion. Existing solutions face several limitations:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Cellular Networks&lt;/strong&gt;: Often overloaded or damaged during disasters&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Wi-Fi/Bluetooth&lt;/strong&gt;: Limited range (typically &amp;lt;100m)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Satellite Phones&lt;/strong&gt;: Expensive and not widely available&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Walkie-Talkies&lt;/strong&gt;: Limited range and require direct line of sight&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;-our-solution&#34;&gt;💡 Our Solution&lt;/h2&gt;
+&lt;p&gt;LoRi provides an infrastructure-independent emergency communication system with:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Long-range communication&lt;/strong&gt; using LoRa technology (up to 15 km in rural areas)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Multi-hop networking&lt;/strong&gt; to extend coverage beyond direct line of sight&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Voice activation&lt;/strong&gt; for hands-free emergency alerts&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Real-time location tracking&lt;/strong&gt; of distress signals&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Web-based dashboard&lt;/strong&gt; for monitoring and management&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;-system-architecture&#34;&gt;🛠️ System Architecture&lt;/h2&gt;
+&lt;h3 id=&#34;hardware-components&#34;&gt;Hardware Components&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;LoRa Nodes&lt;/strong&gt;: Arduino-based devices with LoRa modules&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Gateway&lt;/strong&gt;: Central LoRa receiver connected to the internet&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Sensors&lt;/strong&gt;: GPS for location tracking, microphone for voice activation&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;software-stack&#34;&gt;Software Stack&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Node.js Backend&lt;/strong&gt;: Handles data processing and storage&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;MongoDB Database&lt;/strong&gt;: Stores emergency alerts and location data&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Web Interface&lt;/strong&gt;: Real-time monitoring dashboard with interactive map&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;-key-features&#34;&gt;🚀 Key Features&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Long-range Communication&lt;/strong&gt;: Up to 15 km in optimal conditions&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Low Power Consumption&lt;/strong&gt;: Battery life of several years&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Secure Data Transmission&lt;/strong&gt;: Encrypted communication&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Real-time Tracking&lt;/strong&gt;: GPS-enabled location services&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Multi-hop Networking&lt;/strong&gt;: Extends coverage through node-to-node communication&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Voice Activation&lt;/strong&gt;: Hands-free emergency alerts&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;-technical-implementation&#34;&gt;🏗️ Technical Implementation&lt;/h2&gt;
+&lt;h3 id=&#34;hardware-setup&#34;&gt;Hardware Setup&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Microcontroller&lt;/strong&gt;: ESP32 or Arduino MKR WAN 1300&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;LoRa Module&lt;/strong&gt;: RFM95/96 for long-range communication&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;GPS Module&lt;/strong&gt;: NEO-6M for location tracking&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Power Source&lt;/strong&gt;: Rechargeable battery pack&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;software-components&#34;&gt;Software Components&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Backend&lt;/strong&gt;: Node.js with Express&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Database&lt;/strong&gt;: MongoDB for data storage&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Frontend&lt;/strong&gt;: Real-time dashboard with interactive map&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Firmware&lt;/strong&gt;: Arduino-based for LoRa nodes&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;-web-dashboard&#34;&gt;📱 Web Dashboard&lt;/h2&gt;
+&lt;p&gt;The web interface provides:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Real-time map view of active nodes&lt;/li&gt;
+&lt;li&gt;Emergency alerts with location markers&lt;/li&gt;
+&lt;li&gt;Node status monitoring&lt;/li&gt;
+&lt;li&gt;Historical data and analytics&lt;/li&gt;
+&lt;li&gt;Alert management system&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;-use-cases&#34;&gt;🎯 Use Cases&lt;/h2&gt;
+&lt;h3 id=&#34;disaster-response&#34;&gt;Disaster Response&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Coordinate rescue operations when traditional networks are down&lt;/li&gt;
+&lt;li&gt;Track first responders in the field&lt;/li&gt;
+&lt;li&gt;Send emergency alerts to affected areas&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;remote-areas&#34;&gt;Remote Areas&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Provide communication in areas with no cellular coverage&lt;/li&gt;
+&lt;li&gt;Enable connectivity for remote communities&lt;/li&gt;
+&lt;li&gt;Support for agricultural and environmental monitoring&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;event-management&#34;&gt;Event Management&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Temporary communication networks for festivals&lt;/li&gt;
+&lt;li&gt;Emergency coordination at large gatherings&lt;/li&gt;
+&lt;li&gt;Staff communication in challenging environments&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;-getting-started&#34;&gt;🚀 Getting Started&lt;/h2&gt;
+&lt;h3 id=&#34;prerequisites&#34;&gt;Prerequisites&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Node.js (v14 or later)&lt;/li&gt;
+&lt;li&gt;MongoDB Atlas account (or local MongoDB instance)&lt;/li&gt;
+&lt;li&gt;Arduino IDE (for hardware programming)&lt;/li&gt;
+&lt;li&gt;LoRa modules (e.g., RFM95/96)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;installation&#34;&gt;Installation&lt;/h3&gt;
+&lt;ol&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;Clone the repository&lt;/strong&gt;&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;div style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;
+&lt;table style=&#34;border-spacing:0;padding:0;margin:0;border:0;&#34;&gt;&lt;tr&gt;&lt;td style=&#34;vertical-align:top;padding:0;margin:0;border:0;&#34;&gt;
+&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code&gt;&lt;span style=&#34;white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f&#34;&gt;1
+&lt;/span&gt;&lt;span style=&#34;white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f&#34;&gt;2
+&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;
+&lt;td style=&#34;vertical-align:top;padding:0;margin:0;border:0;;width:100%&#34;&gt;
+&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;git clone https://github.com/johntharian/lori.git
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;cd lori/Node
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+&lt;/div&gt;
+&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;Install dependencies&lt;/strong&gt;&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;div style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;
+&lt;table style=&#34;border-spacing:0;padding:0;margin:0;border:0;&#34;&gt;&lt;tr&gt;&lt;td style=&#34;vertical-align:top;padding:0;margin:0;border:0;&#34;&gt;
+&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code&gt;&lt;span style=&#34;white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f&#34;&gt;1
+&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;
+&lt;td style=&#34;vertical-align:top;padding:0;margin:0;border:0;;width:100%&#34;&gt;
+&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;npm install
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+&lt;/div&gt;
+&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;Configure environment&lt;/strong&gt;
+Create a &lt;code&gt;.env&lt;/code&gt; file with your MongoDB connection string:&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;div style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;
+&lt;table style=&#34;border-spacing:0;padding:0;margin:0;border:0;&#34;&gt;&lt;tr&gt;&lt;td style=&#34;vertical-align:top;padding:0;margin:0;border:0;&#34;&gt;
+&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code&gt;&lt;span style=&#34;white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f&#34;&gt;1
+&lt;/span&gt;&lt;span style=&#34;white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f&#34;&gt;2
+&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;
+&lt;td style=&#34;vertical-align:top;padding:0;margin:0;border:0;;width:100%&#34;&gt;
+&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code class=&#34;language-fallback&#34; data-lang=&#34;fallback&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;MONGODB_URI=mongodb+srv://&amp;lt;username&amp;gt;:&amp;lt;password&amp;gt;@cluster.mongodb.net/lori
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;PORT=3000
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+&lt;/div&gt;
+&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;Start the server&lt;/strong&gt;&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;div style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;
+&lt;table style=&#34;border-spacing:0;padding:0;margin:0;border:0;&#34;&gt;&lt;tr&gt;&lt;td style=&#34;vertical-align:top;padding:0;margin:0;border:0;&#34;&gt;
+&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code&gt;&lt;span style=&#34;white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f&#34;&gt;1
+&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;
+&lt;td style=&#34;vertical-align:top;padding:0;margin:0;border:0;;width:100%&#34;&gt;
+&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;node index.js
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+&lt;/div&gt;
+&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;Access the dashboard&lt;/strong&gt;
+Open &lt;code&gt;http://localhost:3000&lt;/code&gt; in your web browser&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id=&#34;-demo&#34;&gt;🎥 Demo&lt;/h2&gt;
+&lt;p&gt;Check out our &lt;a href=&#34;https://youtu.be/GhQmxzeg5oc&#34;&gt;YouTube demo&lt;/a&gt; to see LoRi in action!&lt;/p&gt;
+- https://yourdomain.com/projects/lori-emergency-communication/ - </description>
+        </item>
+    
+    
+    
+        <item>
+        <title>Real-time Remote Browser Session Streamer</title>
+        <link>https://yourdomain.com/projects/remote-browser-streamer/</link>
+        <pubDate>Fri, 03 Oct 2025 00:00:00 +0000</pubDate>
+        
+        <guid>https://yourdomain.com/projects/remote-browser-streamer/</guid>
+        <description>John Tharian https://yourdomain.com/projects/remote-browser-streamer/ -&lt;h2 id=&#34;overview&#34;&gt;Overview&lt;/h2&gt;
+&lt;p&gt;A real-time remote browser streaming system that allows users to interact with a browser instance running on a server through a web interface.&lt;/p&gt;
+&lt;p&gt;&lt;a href=&#34;https://www.loom.com/share/34e54b17e36742bcac979c58bf6992cf&#34;&gt;&lt;img src=&#34;https://cdn.loom.com/sessions/thumbnails/34e54b17e36742bcac979c58bf6992cf-f2323653857f5a94-full-play.gif&#34; alt=&#34;Working Demo&#34;&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;em&gt;Click the image above to watch the full demo video&lt;/em&gt;&lt;/p&gt;
+&lt;h2 id=&#34;-table-of-contents&#34;&gt;📋 Table of Contents&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;#%EF%B8%8F-architecture-and-design-choices&#34;&gt;🏗️ Architecture &amp;amp; Design Choices&lt;/a&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href=&#34;#system-architecture&#34;&gt;System Architecture&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;#technology-stack&#34;&gt;Technology Stack&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;#key-design-decisions&#34;&gt;Key Design Decisions&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;#-setup&#34;&gt;🚀 Setup&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;#prerequisites&#34;&gt;🛠️ Prerequisites&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;#local-development&#34;&gt;💻 Local Development&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;#troubleshooting&#34;&gt;🔍 Troubleshooting&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;#server&#34;&gt;🌐 Server&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;#client&#34;&gt;🌐 Client&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&#34;#future-improvements&#34;&gt;📈 Future Improvements&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;-architecture-and-design-choices&#34;&gt;🏗️ Architecture and Design Choices&lt;/h2&gt;
+&lt;h3 id=&#34;system-architecture&#34;&gt;System Architecture&lt;/h3&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;div style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;
+&lt;table style=&#34;border-spacing:0;padding:0;margin:0;border:0;&#34;&gt;&lt;tr&gt;&lt;td style=&#34;vertical-align:top;padding:0;margin:0;border:0;&#34;&gt;
+&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code&gt;&lt;span style=&#34;white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f&#34;&gt;1
+&lt;/span&gt;&lt;span style=&#34;white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f&#34;&gt;2
+&lt;/span&gt;&lt;span style=&#34;white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f&#34;&gt;3
+&lt;/span&gt;&lt;span style=&#34;white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f&#34;&gt;4
+&lt;/span&gt;&lt;span style=&#34;white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f&#34;&gt;5
+&lt;/span&gt;&lt;span style=&#34;white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f&#34;&gt;6
+&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;
+&lt;td style=&#34;vertical-align:top;padding:0;margin:0;border:0;;width:100%&#34;&gt;
+&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code class=&#34;language-fallback&#34; data-lang=&#34;fallback&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;┌─────────────────┐     ┌───────────────────────┐     ┌────────────────────┐
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;│                 │     │                       │     │                    │
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;│  Web Client     │◄───►│  Go Server            │◄───►│  Playwright        │
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;│  (Browser)      │     │  (WebRTC Signaling)   │     │ (Headless Browser) │
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;│                 │     │                       │     │                    │
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;└─────────────────┘     └───────────────────────┘     └────────────────────┘
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+&lt;/div&gt;
+&lt;/div&gt;&lt;h3 id=&#34;technology-stack&#34;&gt;Technology Stack&lt;/h3&gt;
+&lt;h4 id=&#34;1-server-side-go&#34;&gt;1. Server-Side (Go)&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;Language/Framework&lt;/strong&gt;: Go (Golang)&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Chosen for its excellent concurrency model and performance&lt;/li&gt;
+&lt;li&gt;Built-in HTTP server for handling WebRTC signaling&lt;/li&gt;
+&lt;li&gt;Strong type safety and standard library&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;WebRTC (Pion Library)&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Enables real-time, peer-to-peer communication&lt;/li&gt;
+&lt;li&gt;Handles NAT traversal using STUN servers&lt;/li&gt;
+&lt;li&gt;Efficient data channel for browser control messages&lt;/li&gt;
+&lt;li&gt;Low-latency video streaming capabilities&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;Playwright-Go&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Cross-browser automation&lt;/li&gt;
+&lt;li&gt;Headless browser control&lt;/li&gt;
+&lt;li&gt;Screenshot capture for screen sharing&lt;/li&gt;
+&lt;li&gt;JavaScript execution in the browser context&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h4 id=&#34;2-client-side-javascripthtml5&#34;&gt;2. Client-Side (JavaScript/HTML5)&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;WebRTC Data Channels&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Bi-directional communication&lt;/li&gt;
+&lt;li&gt;Low-latency message passing&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;Canvas API&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Efficient rendering of remote screen updates&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;key-design-decisions&#34;&gt;Key Design Decisions&lt;/h3&gt;
+&lt;ol&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;WebRTC Over WebSockets&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Chose WebRTC for its peer-to-peer capabilities&lt;/li&gt;
+&lt;li&gt;Lower latency for real-time interaction&lt;/li&gt;
+&lt;li&gt;Better handling of media streaming&lt;/li&gt;
+&lt;li&gt;Built-in NAT traversal&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;Screenshot-Based Streaming&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Simple implementation using Playwright&amp;rsquo;s screenshot API&lt;/li&gt;
+&lt;li&gt;Frame-by-frame updates for screen sharing&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;Graceful Shutdown&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Proper cleanup of resources on server shutdown&lt;/li&gt;
+&lt;li&gt;Signal handling for Ctrl+C&lt;/li&gt;
+&lt;li&gt;Graceful degradation of services&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;Security Considerations&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Input validation on both client and server&lt;/li&gt;
+&lt;li&gt;CORS protection&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;Error Handling&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Comprehensive logging throughout the application&lt;/li&gt;
+&lt;li&gt;Graceful recovery from panics&lt;/li&gt;
+&lt;li&gt;User-friendly error messages&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id=&#34;-setup&#34;&gt;🚀 Setup&lt;/h2&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;Clone the repository and navigate to the project directory&lt;/strong&gt;:
+&lt;div class=&#34;highlight&#34;&gt;&lt;div style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;
+&lt;table style=&#34;border-spacing:0;padding:0;margin:0;border:0;&#34;&gt;&lt;tr&gt;&lt;td style=&#34;vertical-align:top;padding:0;margin:0;border:0;&#34;&gt;
+&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code&gt;&lt;span style=&#34;white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f&#34;&gt;1
+&lt;/span&gt;&lt;span style=&#34;white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f&#34;&gt;2
+&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;
+&lt;td style=&#34;vertical-align:top;padding:0;margin:0;border:0;;width:100%&#34;&gt;
+&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;git clone https://github.com/johntharian/Remote-Browser-Client-Server-System.git
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;cd Remote-Browser-Client-Server-System
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+&lt;/div&gt;
+&lt;/div&gt;&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h3 id=&#34;prerequisites&#34;&gt;Prerequisites&lt;/h3&gt;
+&lt;h4 id=&#34;install-go&#34;&gt;Install Go&lt;/h4&gt;
+&lt;p&gt;Download the installer from &lt;a href=&#34;https://golang.org/dl/&#34;&gt;golang.org/dl&lt;/a&gt;
+- Run the installer and follow the prompts&lt;/p&gt;
+&lt;h4 id=&#34;install-nodejs-and-npm&#34;&gt;Install Node.js and npm&lt;/h4&gt;
+&lt;ol&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;macOS (using Homebrew)&lt;/strong&gt;:&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;div style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;
+&lt;table style=&#34;border-spacing:0;padding:0;margin:0;border:0;&#34;&gt;&lt;tr&gt;&lt;td style=&#34;vertical-align:top;padding:0;margin:0;border:0;&#34;&gt;
+&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code&gt;&lt;span style=&#34;white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f&#34;&gt;1
+&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;
+&lt;td style=&#34;vertical-align:top;padding:0;margin:0;border:0;;width:100%&#34;&gt;
+&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;brew install node
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+&lt;/div&gt;
+&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;Linux (Debian/Ubuntu)&lt;/strong&gt;:&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;div style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;
+&lt;table style=&#34;border-spacing:0;padding:0;margin:0;border:0;&#34;&gt;&lt;tr&gt;&lt;td style=&#34;vertical-align:top;padding:0;margin:0;border:0;&#34;&gt;
+&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code&gt;&lt;span style=&#34;white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f&#34;&gt;1
+&lt;/span&gt;&lt;span style=&#34;white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f&#34;&gt;2
+&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;
+&lt;td style=&#34;vertical-align:top;padding:0;margin:0;border:0;;width:100%&#34;&gt;
+&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;curl -fsSL https://deb.nodesource.com/setup_lts.x | sudo -E bash -
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;sudo apt-get install -y nodejs
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+&lt;/div&gt;
+&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;Windows&lt;/strong&gt;:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Download the LTS version from &lt;a href=&#34;https://nodejs.org/&#34;&gt;nodejs.org&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;Run the installer and follow the prompts&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;Verify installations&lt;/strong&gt;:&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;div style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;
+&lt;table style=&#34;border-spacing:0;padding:0;margin:0;border:0;&#34;&gt;&lt;tr&gt;&lt;td style=&#34;vertical-align:top;padding:0;margin:0;border:0;&#34;&gt;
+&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code&gt;&lt;span style=&#34;white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f&#34;&gt;1
+&lt;/span&gt;&lt;span style=&#34;white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f&#34;&gt;2
+&lt;/span&gt;&lt;span style=&#34;white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f&#34;&gt;3
+&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;
+&lt;td style=&#34;vertical-align:top;padding:0;margin:0;border:0;;width:100%&#34;&gt;
+&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;go version
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;node --version
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;npx --version
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+&lt;/div&gt;
+&lt;/div&gt;&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h3 id=&#34;local-development&#34;&gt;Local Development&lt;/h3&gt;
+&lt;ol&gt;
+&lt;li&gt;
+&lt;p&gt;Install Go dependencies:&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;div style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;
+&lt;table style=&#34;border-spacing:0;padding:0;margin:0;border:0;&#34;&gt;&lt;tr&gt;&lt;td style=&#34;vertical-align:top;padding:0;margin:0;border:0;&#34;&gt;
+&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code&gt;&lt;span style=&#34;white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f&#34;&gt;1
+&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;
+&lt;td style=&#34;vertical-align:top;padding:0;margin:0;border:0;;width:100%&#34;&gt;
+&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;go mod tidy
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+&lt;/div&gt;
+&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Install Playwright&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;div style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;
+&lt;table style=&#34;border-spacing:0;padding:0;margin:0;border:0;&#34;&gt;&lt;tr&gt;&lt;td style=&#34;vertical-align:top;padding:0;margin:0;border:0;&#34;&gt;
+&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code&gt;&lt;span style=&#34;white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f&#34;&gt;1
+&lt;/span&gt;&lt;span style=&#34;white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f&#34;&gt;2
+&lt;/span&gt;&lt;span style=&#34;white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f&#34;&gt;3
+&lt;/span&gt;&lt;span style=&#34;white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f&#34;&gt;4
+&lt;/span&gt;&lt;span style=&#34;white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f&#34;&gt;5
+&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;
+&lt;td style=&#34;vertical-align:top;padding:0;margin:0;border:0;;width:100%&#34;&gt;
+&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#75715e&#34;&gt;# Install Playwright&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;go install github.com/playwright-community/playwright-go/cmd/playwright@v0.5200.0
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;&lt;span style=&#34;color:#75715e&#34;&gt;# Install browsers (this might take a few minutes)&lt;/span&gt;
+&lt;/span&gt;&lt;/span&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;npx playwright install --with-deps
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+&lt;/div&gt;
+&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Verify Playwright installation:&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;div style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;
+&lt;table style=&#34;border-spacing:0;padding:0;margin:0;border:0;&#34;&gt;&lt;tr&gt;&lt;td style=&#34;vertical-align:top;padding:0;margin:0;border:0;&#34;&gt;
+&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code&gt;&lt;span style=&#34;white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f&#34;&gt;1
+&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;
+&lt;td style=&#34;vertical-align:top;padding:0;margin:0;border:0;;width:100%&#34;&gt;
+&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;npx playwright --version
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+&lt;/div&gt;
+&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Start the WebRTC server:&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;div style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;
+&lt;table style=&#34;border-spacing:0;padding:0;margin:0;border:0;&#34;&gt;&lt;tr&gt;&lt;td style=&#34;vertical-align:top;padding:0;margin:0;border:0;&#34;&gt;
+&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code&gt;&lt;span style=&#34;white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f&#34;&gt;1
+&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;
+&lt;td style=&#34;vertical-align:top;padding:0;margin:0;border:0;;width:100%&#34;&gt;
+&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;go run cmd/server/main.go
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+&lt;/div&gt;
+&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Open index.html (client) in a browser&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h3 id=&#34;troubleshooting&#34;&gt;Troubleshooting&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;If you encounter browser-related issues, try reinstalling Playwright browsers:
+&lt;div class=&#34;highlight&#34;&gt;&lt;div style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;
+&lt;table style=&#34;border-spacing:0;padding:0;margin:0;border:0;&#34;&gt;&lt;tr&gt;&lt;td style=&#34;vertical-align:top;padding:0;margin:0;border:0;&#34;&gt;
+&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code&gt;&lt;span style=&#34;white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f&#34;&gt;1
+&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;
+&lt;td style=&#34;vertical-align:top;padding:0;margin:0;border:0;;width:100%&#34;&gt;
+&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;npx playwright install --force
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+&lt;/div&gt;
+&lt;/div&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;server&#34;&gt;Server&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Runs a browser instance using &lt;strong&gt;Playwright&lt;/strong&gt;.&lt;/li&gt;
+&lt;li&gt;Streams the rendered contents of the browser (e.g., a webpage opened in the browser instance) to connected clients.&lt;/li&gt;
+&lt;li&gt;Accepts user actions (e.g., clicks, typing, navigation) from a client and applies them to the Playwright browser instance.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;client&#34;&gt;Client&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Runs locally in a browser.&lt;/li&gt;
+&lt;li&gt;Displays the streamed contents of the remote Playwright browser session.&lt;/li&gt;
+&lt;li&gt;Lets the user interact with the page (e.g., by clicking, scrolling, or typing).&lt;/li&gt;
+&lt;li&gt;Sends those interactions back to the server, where they are executed in the Playwright-controlled browser.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;future-improvements&#34;&gt;Future Improvements&lt;/h2&gt;
+&lt;h3 id=&#34;core-functionality&#34;&gt;Core Functionality&lt;/h3&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;Chrome DevTools Protocol (CDP) Integration&lt;/strong&gt;
+&lt;ul&gt;
+&lt;li&gt;Leverage Playwright&amp;rsquo;s CDP support for more efficient browser session streaming&lt;/li&gt;
+&lt;li&gt;Implement frame-by-frame video streaming for smoother remote interaction&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h3 id=&#34;security--reliability&#34;&gt;Security &amp;amp; Reliability&lt;/h3&gt;
+&lt;ol start=&#34;2&#34;&gt;
+&lt;li&gt;&lt;strong&gt;Security Features&lt;/strong&gt;
+&lt;ul&gt;
+&lt;li&gt;Add authentication and authorization&lt;/li&gt;
+&lt;li&gt;Implement session encryption&lt;/li&gt;
+&lt;li&gt;Add rate limiting and abuse prevention&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h3 id=&#34;scalability&#34;&gt;Scalability&lt;/h3&gt;
+&lt;ol start=&#34;3&#34;&gt;
+&lt;li&gt;&lt;strong&gt;Multi-User Support&lt;/strong&gt;
+&lt;ul&gt;
+&lt;li&gt;Session sharing capabilities&lt;/li&gt;
+&lt;li&gt;Collaborative browsing features&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ol&gt;
+- https://yourdomain.com/projects/remote-browser-streamer/ - </description>
+        </item>
+    
+    
+    
+        <item>
+        <title>🌱 ZeW-IT - Zero Waste Integrated Technology</title>
+        <link>https://yourdomain.com/projects/zew-it-waste-management/</link>
+        <pubDate>Fri, 29 Jan 2021 00:00:00 +0000</pubDate>
+        
+        <guid>https://yourdomain.com/projects/zew-it-waste-management/</guid>
+        <description>John Tharian https://yourdomain.com/projects/zew-it-waste-management/ -&lt;h2 id=&#34;overview&#34;&gt;Overview&lt;/h2&gt;
+&lt;p&gt;ZeW-IT (Zero Waste Integrated Technology) is an innovative IoT-based automated waste segregation and management system. It&amp;rsquo;s designed to tackle the growing waste management crisis by providing an intelligent, automated solution that not only segregates waste with 98% accuracy but also converts organic waste into compost and rewards users for responsible waste disposal.&lt;/p&gt;
+&lt;h2 id=&#34;-the-problem&#34;&gt;🎯 The Problem&lt;/h2&gt;
+&lt;p&gt;Current waste management systems face significant challenges:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;No commercial-level automatic waste segregation&lt;/li&gt;
+&lt;li&gt;Inefficient waste collection processes&lt;/li&gt;
+&lt;li&gt;Lack of public engagement in waste management&lt;/li&gt;
+&lt;li&gt;Organic waste not being effectively recycled&lt;/li&gt;
+&lt;li&gt;No incentive system for proper waste disposal&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;-our-solution&#34;&gt;💡 Our Solution&lt;/h2&gt;
+&lt;p&gt;ZeW-IT is a comprehensive waste management ecosystem that includes:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Smart Waste Bins&lt;/strong&gt;: Automated segregation of 6 waste types&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;AI-Powered Recognition&lt;/strong&gt;: 98% accurate waste classification&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Waste-to-Reward System&lt;/strong&gt;: Converts waste into redeemable points&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Organic Processing&lt;/strong&gt;: On-site composting with seed pellet rewards&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Smart Collection&lt;/strong&gt;: Real-time bin monitoring and optimized collection routes&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Mobile Integration&lt;/strong&gt;: User and driver applications for better management&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;-system-architecture&#34;&gt;🛠️ System Architecture&lt;/h2&gt;
+&lt;h3 id=&#34;hardware-components&#34;&gt;Hardware Components&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Waste Detection Module&lt;/strong&gt;:
+&lt;ul&gt;
+&lt;li&gt;Camera for image recognition&lt;/li&gt;
+&lt;li&gt;Ultrasonic, capacitive, and inductive sensors&lt;/li&gt;
+&lt;li&gt;RFID card reader for user identification&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Segregation Mechanism&lt;/strong&gt;:
+&lt;ul&gt;
+&lt;li&gt;Hexagonal modular compartments&lt;/li&gt;
+&lt;li&gt;Stepper motor-driven rotation system&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Processing Unit&lt;/strong&gt;:
+&lt;ul&gt;
+&lt;li&gt;Biowaste composting chamber&lt;/li&gt;
+&lt;li&gt;Seed pellet compression module&lt;/li&gt;
+&lt;li&gt;Solar power system with grid connectivity&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;software-stack&#34;&gt;Software Stack&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;AI/ML Model&lt;/strong&gt;: Deep Multiple Instance Learning with 3D ResNets&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Backend&lt;/strong&gt;: C# and Python&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Mobile Apps&lt;/strong&gt;: Built with PhoneGap&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Cloud Platform&lt;/strong&gt;: Real-time monitoring and data analytics&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;-key-features&#34;&gt;🚀 Key Features&lt;/h2&gt;
+&lt;h3 id=&#34;automated-waste-segregation&#34;&gt;Automated Waste Segregation&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;6 dedicated compartments for different waste types&lt;/li&gt;
+&lt;li&gt;98% accurate AI-based classification&lt;/li&gt;
+&lt;li&gt;Touchless operation with sensor activation&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;smart-waste-processing&#34;&gt;Smart Waste Processing&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;On-site organic waste composting&lt;/li&gt;
+&lt;li&gt;Seed pellet production from compost&lt;/li&gt;
+&lt;li&gt;Energy recovery from biochemical processes&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;user-engagement&#34;&gt;User Engagement&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Reward points system&lt;/li&gt;
+&lt;li&gt;Mobile app for waste tracking&lt;/li&gt;
+&lt;li&gt;Real-time bin status and navigation&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;smart-collection&#34;&gt;Smart Collection&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Real-time fill level monitoring&lt;/li&gt;
+&lt;li&gt;Optimized collection routes&lt;/li&gt;
+&lt;li&gt;Driver notification system&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;-use-cases&#34;&gt;🎯 Use Cases&lt;/h2&gt;
+&lt;h3 id=&#34;urban-areas&#34;&gt;Urban Areas&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Public spaces and parks&lt;/li&gt;
+&lt;li&gt;Residential complexes&lt;/li&gt;
+&lt;li&gt;Commercial establishments&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;specialized-facilities&#34;&gt;Specialized Facilities&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Educational institutions&lt;/li&gt;
+&lt;li&gt;Office complexes&lt;/li&gt;
+&lt;li&gt;Shopping malls&lt;/li&gt;
+&lt;li&gt;Industrial areas&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;smart-cities&#34;&gt;Smart Cities&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Municipal waste management&lt;/li&gt;
+&lt;li&gt;Public infrastructure&lt;/li&gt;
+&lt;li&gt;Green initiatives&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;-technical-implementation&#34;&gt;🏗️ Technical Implementation&lt;/h2&gt;
+&lt;h3 id=&#34;waste-classification&#34;&gt;Waste Classification&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Combines computer vision and sensor data&lt;/li&gt;
+&lt;li&gt;Deep learning model trained on diverse waste datasets&lt;/li&gt;
+&lt;li&gt;Continuous learning from user interactions&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;mobile-applications&#34;&gt;Mobile Applications&lt;/h3&gt;
+&lt;h4 id=&#34;user-app&#34;&gt;User App&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;Waste disposal tracking&lt;/li&gt;
+&lt;li&gt;Reward points management&lt;/li&gt;
+&lt;li&gt;Bin locator and navigation&lt;/li&gt;
+&lt;li&gt;Problem reporting&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h4 id=&#34;driver-app&#34;&gt;Driver App&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;Collection route optimization&lt;/li&gt;
+&lt;li&gt;Real-time bin status&lt;/li&gt;
+&lt;li&gt;Collection history and analytics&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;energy-management&#34;&gt;Energy Management&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Solar-powered operation&lt;/li&gt;
+&lt;li&gt;Battery storage system&lt;/li&gt;
+&lt;li&gt;Grid connectivity for excess power&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;-environmental-impact&#34;&gt;🌍 Environmental Impact&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Reduces landfill waste through better segregation&lt;/li&gt;
+&lt;li&gt;Promotes recycling and composting&lt;/li&gt;
+&lt;li&gt;Lowers carbon footprint of waste collection&lt;/li&gt;
+&lt;li&gt;Encourages community participation in sustainability&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h2 id=&#34;-getting-started&#34;&gt;🚀 Getting Started&lt;/h2&gt;
+&lt;h3 id=&#34;prerequisites&#34;&gt;Prerequisites&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;Basic understanding of IoT systems&lt;/li&gt;
+&lt;li&gt;Arduino IDE for hardware programming&lt;/li&gt;
+&lt;li&gt;Python and C# for backend development&lt;/li&gt;
+&lt;li&gt;Mobile development environment for apps&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&#34;installation&#34;&gt;Installation&lt;/h3&gt;
+&lt;ol&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;Clone the repository&lt;/strong&gt;&lt;/p&gt;
+&lt;div class=&#34;highlight&#34;&gt;&lt;div style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;
+&lt;table style=&#34;border-spacing:0;padding:0;margin:0;border:0;&#34;&gt;&lt;tr&gt;&lt;td style=&#34;vertical-align:top;padding:0;margin:0;border:0;&#34;&gt;
+&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code&gt;&lt;span style=&#34;white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f&#34;&gt;1
+&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;
+&lt;td style=&#34;vertical-align:top;padding:0;margin:0;border:0;;width:100%&#34;&gt;
+&lt;pre tabindex=&#34;0&#34; style=&#34;color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;&#34;&gt;&lt;code class=&#34;language-bash&#34; data-lang=&#34;bash&#34;&gt;&lt;span style=&#34;display:flex;&#34;&gt;&lt;span&gt;git clone https://github.com/adithyaanilkumar/ZeW-IT.git
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/td&gt;&lt;/tr&gt;&lt;/table&gt;
+&lt;/div&gt;
+&lt;/div&gt;&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;Set up the hardware&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Assemble the waste segregation mechanism&lt;/li&gt;
+&lt;li&gt;Connect sensors and actuators to Arduino&lt;/li&gt;
+&lt;li&gt;Install the waste detection module&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;Configure the software&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Install required Python/C# dependencies&lt;/li&gt;
+&lt;li&gt;Set up the AI model&lt;/li&gt;
+&lt;li&gt;Configure the mobile applications&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;&lt;strong&gt;Deploy the system&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;Install the smart bin in the target location&lt;/li&gt;
+&lt;li&gt;Connect to power and network&lt;/li&gt;
+&lt;li&gt;Calibrate sensors and AI model&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/li&gt;
+&lt;/ol&gt;
+- https://yourdomain.com/projects/zew-it-waste-management/ - </description>
+        </item>
+    
+    
+    
+    
+  </channel>
+</rss> 

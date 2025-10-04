@@ -1,0 +1,139 @@
+<!-- Custom Sidebar -->
+<div id="sideContainer" class="side-container">
+    <a class="a-block nav-head {{ if eq .Title .Site.Title }}active{{ end }}" href="{{ "/" | relURL }}">
+        <div class="nav-title">
+            {{ .Site.Title }}
+        </div>
+        {{ with .Site.Params.subtitle }}
+        <div class="nav-subtitle">
+            {{ . }}
+        </div>
+        {{ end }}
+    </a>
+
+    <div class="nav-link-list">
+        {{ $currentPage := . }}
+        {{ range .Site.Menus.main }}
+            {{ $active := or (eq $currentPage.RelPermalink .URL) (and (eq $currentPage.Section (replace (replace .URL "/" "") "/" "")) (ne .URL "/")) }}
+            <a class="a-block nav-link-item {{ if $active }}active{{ end }}" href="{{ .URL }}">
+                {{ .Name }}
+            </a>
+        {{ end }}
+
+        <!-- Contact Icons Section -->
+        <div class="contact-section">
+            <div class="contact-title">Connect</div>
+            <div class="contact-links icons-only">
+                <a href="mailto:johntharian@gmail.com" class="contact-link" title="Email">
+                    <i class="fas fa-envelope fa-lg"></i>
+                </a>
+                <a href="https://linkedin.com/in/johntharian" target="_blank" rel="noopener" class="contact-link" title="LinkedIn">
+                    <i class="fab fa-linkedin fa-lg"></i>
+                </a>
+                <a href="https://github.com/johntharian" target="_blank" rel="noopener" class="contact-link" title="GitHub">
+                    <i class="fab fa-github fa-lg"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+        {{ partial "copyright.html" . }}
+    </div>
+</div>
+
+<!-- Add Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<style>
+/* Contact Section Styling */
+.contact-section {
+    margin-top: 2rem;
+    padding: 6rem 1rem;
+    border-top: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.contact-title {
+    font-size: 0.9rem;
+    font-weight: 600;
+    margin: 1rem 0;
+    color: #2c3e50;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    text-align: center;
+}
+
+.contact-links {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+}
+
+.icons-only {
+    flex-direction: row;
+    justify-content: center;
+    gap: 1.5rem;
+    margin-top: 0.5rem;
+}
+
+.icons-only .contact-link {
+    padding: 0.5rem;
+    margin: 0;
+    border-radius: 50%;
+    width: 2.5rem;
+    height: 2.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s ease;
+}
+
+.icons-only .contact-link:hover {
+    background-color: rgba(0, 0, 0, 0.05);
+    transform: translateY(-2px);
+}
+
+.contact-link {
+    display: flex;
+    align-items: center;
+    color: #4a5568;
+    text-decoration: none;
+    padding: 0.5rem 0.75rem;
+    border-radius: 4px;
+    transition: all 0.2s ease;
+}
+
+.contact-link:hover {
+    background-color: rgba(0, 0, 0, 0.05);
+    color: #2c3e50;
+    transform: translateX(3px);
+}
+
+.contact-link i {
+    width: 20px;
+    margin-right: 10px;
+    text-align: center;
+    color: #4a5568;
+}
+
+.contact-link span {
+    font-size: 0.9rem;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    
+    .contact-section {
+        padding: 1rem 0.5rem;
+    }
+    
+    .contact-link {
+        padding: 0.4rem 0.5rem;
+    }
+    
+    .contact-link span {
+        font-size: 0.85rem;
+    }
+}
+</style>

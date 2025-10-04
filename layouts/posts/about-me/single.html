@@ -1,0 +1,50 @@
+{{ define "main" }}
+    <div class="post-list-container post-list-container-shadow">
+        <div class="post">
+            <div class="post-head-wrapper-text-only">
+                <div class="post-title">
+                    {{ .Title }}
+                    {{ if .Params.description }}
+                    <div class="post-subtitle">
+                        {{ .Params.description }}
+                    </div>
+                    {{ end }}
+                    <div class="post-meta">
+                        {{ if .Params.categories }}
+                            <i class="material-icons" style="">folder</i>
+                                <a href="{{ "/categories/" | relLangURL }}{{ .Params.categories | urlize }}">{{ .Params.categories }}</a>
+                                &nbsp;
+                        {{ end }}
+
+                        {{ if gt .Params.tags 0 }}
+                            <i class="material-icons" style="">label</i>
+                            {{ range .Params.tags }}
+                                <a href="{{ "/tags/" | relLangURL }}{{ . | urlize }}">{{ . }}</a>
+                                &nbsp;
+                            {{ end }}
+                        {{ end }}
+                    </div>
+                </div>
+            </div>
+            
+            <div class="post-body-wrapper">
+                <div class="post-body" v-pre>
+                    {{.Content}}
+                </div>
+            </div>
+            
+            <nav class="post-pagination">
+                <span class="newer-posts">
+                    {{ i18n "prev_link" }}<br>{{ i18n "no_older_posts" }}
+                </span>
+                
+                {{ $allPages := where .Site.RegularPages "Section" "projects" | first 1 }}
+                {{ range first 1 $allPages }}
+                    <a class="older-posts" href="{{ .RelPermalink }}">
+                        {{ i18n "next_link" }}<br>{{ .Title }}
+                    </a>
+                {{ end }}
+            </nav>
+        </div>
+    </div>
+{{ end }}

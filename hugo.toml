@@ -1,0 +1,49 @@
+baseURL = 'https://yourdomain.com/'
+languageCode = 'en-us'
+theme = 'stack'
+title = 'John Tharian'
+
+[params]
+  # General information
+  name = "John Tharian"
+  headline = "Your Professional Headline"
+  description = "A brief description about yourself and what you do"
+  
+  # Social links (update with your actual profiles)
+  [[params.social]]
+    name = "github"
+    url = "https://github.com/johntharian"
+  [[params.social]]
+    name = "linkedin"
+    url = "https://linkedin.com/in/johntharian"
+  
+  # Enable custom sidebar
+  customSidebar = true
+  
+  # Remove copyright text
+  copyright = ""
+  hideCopyright = true
+  
+  # Navigation links
+  [[menu.main]]
+    name = "Home"
+    url = "/"
+    weight = 1
+  [[menu.main]]
+    name = "About"
+    url = "/posts/about-me"
+    weight = 2
+  [[menu.main]]
+    name = "Projects"
+    url = "/projects/"
+    weight = 3
+  [[menu.main]]
+    name = "Contact"
+    url = "/contact"
+    weight = 4
+
+[markup]
+  [markup.highlight]
+    codeFences = true
+    guessSyntax = true
+    lineNos = true

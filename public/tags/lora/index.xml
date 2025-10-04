@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>LoRa on John Tharian</title>
+    <link>https://yourdomain.com/tags/lora/</link>
+    <description>Recent content in LoRa on John Tharian</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Sun, 09 Feb 2020 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://yourdomain.com/tags/lora/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>🌍 LoRi - LoRa Based Emergency Communication System</title>
+      <link>https://yourdomain.com/projects/lori-emergency-communication/</link>
+      <pubDate>Sun, 09 Feb 2020 00:00:00 +0000</pubDate>
+      <guid>https://yourdomain.com/projects/lori-emergency-communication/</guid>
+      <description>&lt;h2 id=&#34;overview&#34;&gt;Overview&lt;/h2&gt;&#xA;&lt;p&gt;LoRi is an innovative Emergency Communication System (ECS) that leverages LoRa (Long Range) technology to provide reliable, long-range communication during disaster scenarios when traditional communication infrastructure is unavailable. It enables critical communication when it&amp;rsquo;s needed most.&lt;/p&gt;&#xA;&lt;h2 id=&#34;-the-problem&#34;&gt;🎯 The Problem&lt;/h2&gt;&#xA;&lt;p&gt;During emergencies and natural disasters, traditional communication networks often fail due to infrastructure damage or network congestion. Existing solutions face several limitations:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;Cellular Networks&lt;/strong&gt;: Often overloaded or damaged during disasters&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Wi-Fi/Bluetooth&lt;/strong&gt;: Limited range (typically &amp;lt;100m)&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Satellite Phones&lt;/strong&gt;: Expensive and not widely available&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Walkie-Talkies&lt;/strong&gt;: Limited range and require direct line of sight&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;-our-solution&#34;&gt;💡 Our Solution&lt;/h2&gt;&#xA;&lt;p&gt;LoRi provides an infrastructure-independent emergency communication system with:&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

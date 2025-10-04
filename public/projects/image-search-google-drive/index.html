@@ -1,0 +1,1337 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<title>Image Search for Google Drive</title>
+
+
+
+
+<meta charset="utf-8">
+<meta name="X-UA-Compatible" content="IE=edge">
+<meta name="google-site-verification" content="">
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=5, user-scalable=5" name="viewport">
+<meta content="telephone=no" name="format-detection">
+<meta name="description" content="A powerful semantic image search application that helps you find images in your Google Drive using natural language descriptions.">
+<meta name="renderer" content="webkit">
+<meta name="theme-color" content="#ffffff">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+
+
+
+
+
+
+      <script src="/js/toc.js"></script>
+    
+    <link type="text/css" rel="stylesheet" href="/vendor/css/bootstrap.min.css">
+
+<link rel="stylesheet" href="/scss/dark-mode.min.07d720a30de74d751acd032cc3eece0e00f42fb96f56d19e1f852b5e8ae18441.css" integrity="sha256-B9cgow3nTXUazQMsw&#43;7ODgD0L7lvVtGeH4UrXorhhEE=" media="screen">
+
+
+<link rel="stylesheet"
+          href="https://fonts.googleapis.com/css?family=Material+Icons">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</head>
+<body>
+    	<div id="app"><div class="single-column-drawer-container" id="drawer"
+     v-bind:class="{ 'single-column-drawer-container-active': isDrawerOpen }">
+    <div class="drawer-content">
+        <div class="drawer-menu">
+            
+            
+            
+                
+                
+                
+                    
+                
+                
+                
+                <a class="a-block drawer-menu-item active" href="/">
+                    Home
+                </a>
+                
+            
+                
+                
+                
+                
+                
+                <a class="a-block drawer-menu-item false" href="/posts/about-me">
+                    About
+                </a>
+                
+            
+                
+                
+                
+                    
+                
+                
+                
+                <a class="a-block drawer-menu-item active" href="/projects/">
+                    Projects
+                </a>
+                
+            
+                
+                
+                
+                
+                
+                <a class="a-block drawer-menu-item false" href="/contact">
+                    Contact
+                </a>
+                
+            
+            
+            <div class="toc">
+
+
+	<div class="toc-content">
+	
+		
+		
+		
+		<center>- CATALOG -</center>
+		
+		
+		<ul>
+			
+				
+				
+					
+						
+						
+						
+						
+							
+								
+									<ul>
+								
+							
+						
+						
+							<li>
+								<a href="#overview" class="nav-overview">
+									Overview
+								</a>
+							</li>
+						
+						
+					
+				
+			
+				
+				
+					
+						
+						
+						
+						
+						
+							<li>
+								<a href="#-motivation" class="nav--motivation">
+									🎯 Motivation
+								</a>
+							</li>
+						
+						
+					
+				
+			
+				
+				
+					
+						
+						
+						
+						
+						
+							<li>
+								<a href="#use-cases" class="nav-use-cases">
+									Use Cases
+								</a>
+							</li>
+						
+						
+					
+				
+			
+				
+				
+					
+						
+						
+						
+						
+							
+								
+									<ul>
+								
+							
+						
+						
+							<li>
+								<a href="#personal-image-library" class="nav-personal-image-library">
+									Personal Image Library
+								</a>
+							</li>
+						
+						
+					
+				
+			
+				
+				
+					
+						
+						
+						
+						
+						
+							<li>
+								<a href="#creative-projects" class="nav-creative-projects">
+									Creative Projects
+								</a>
+							</li>
+						
+						
+					
+				
+			
+				
+				
+					
+						
+						
+						
+						
+						
+							<li>
+								<a href="#e-commerce--product-management" class="nav-e-commerce--product-management">
+									E-commerce &amp; Product Management
+								</a>
+							</li>
+						
+						
+					
+				
+			
+				
+				
+					
+						
+						
+						
+						
+						
+							<li>
+								<a href="#research--education" class="nav-research--education">
+									Research &amp; Education
+								</a>
+							</li>
+						
+						
+					
+				
+			
+				
+				
+					
+						
+						
+						
+							
+								</ul>
+							
+						
+						
+						
+							<li>
+								<a href="#key-features" class="nav-key-features">
+									Key Features
+								</a>
+							</li>
+						
+						
+					
+				
+			
+				
+				
+					
+						
+						
+						
+						
+						
+							<li>
+								<a href="#technologies-used" class="nav-technologies-used">
+									Technologies Used
+								</a>
+							</li>
+						
+						
+					
+				
+			
+				
+				
+					
+						
+						
+						
+						
+						
+							<li>
+								<a href="#how-it-works" class="nav-how-it-works">
+									How It Works
+								</a>
+							</li>
+						
+						
+					
+				
+			
+				
+				
+					
+						
+						
+						
+						
+							
+								
+									<ul>
+								
+							
+						
+						
+							<li>
+								<a href="#system-architecture" class="nav-system-architecture">
+									System Architecture
+								</a>
+							</li>
+						
+						
+					
+				
+			
+				
+				
+					
+						
+						
+						
+							
+								</ul>
+							
+						
+						
+						
+							<li>
+								<a href="#challenges--solutions" class="nav-challenges--solutions">
+									Challenges &amp; Solutions
+								</a>
+							</li>
+						
+						
+					
+				
+			
+				
+				
+					
+						
+						
+						
+						
+							
+								
+									<ul>
+								
+							
+						
+						
+							<li>
+								<a href="#challenge-1-efficient-image-indexing" class="nav-challenge-1-efficient-image-indexing">
+									Challenge 1: Efficient Image Indexing
+								</a>
+							</li>
+						
+						
+					
+				
+			
+				
+				
+					
+						
+						
+						
+						
+						
+							<li>
+								<a href="#challenge-2-accurate-semantic-search" class="nav-challenge-2-accurate-semantic-search">
+									Challenge 2: Accurate Semantic Search
+								</a>
+							</li>
+						
+						
+					
+				
+			
+				
+				
+					
+						
+						
+						
+						
+						
+							<li>
+								<a href="#challenge-3-real-time-updates" class="nav-challenge-3-real-time-updates">
+									Challenge 3: Real-time Updates
+								</a>
+							</li>
+						
+						
+					
+				
+			
+				
+				
+					
+						
+						
+						
+							
+								</ul>
+							
+						
+						
+						
+							<li>
+								<a href="#what-i-learned" class="nav-what-i-learned">
+									What I Learned
+								</a>
+							</li>
+						
+						
+					
+				
+			
+				
+				
+					
+						
+						
+						
+						
+						
+							<li>
+								<a href="#future-improvements" class="nav-future-improvements">
+									Future Improvements
+								</a>
+							</li>
+						
+						
+					
+				
+			
+				
+				
+					
+						
+						
+						
+						
+						
+							<li>
+								<a href="#getting-started" class="nav-getting-started">
+									Getting Started
+								</a>
+							</li>
+						
+						
+					
+				
+			
+		</ul>
+	</div>
+
+</div>
+            
+        </div>
+    </div>
+</div>
+<transition name="fade">
+    <div id="drawer-mask" v-bind:class="{ 'single-column-drawer-mask': mounted }" v-if="isDrawerOpen" v-on:click="toggleDrawer"></div>
+</transition>
+<nav id="navBar" class="navbar sticky-top navbar-light single-column-nav-container">
+    <div id="navBackground" class="nav-background"></div>
+    <div class="container container-narrow nav-content">
+        <button id="nav_dropdown_btn" class="nav-dropdown-toggle" type="button" v-on:click="toggleDrawer">
+            <i class="material-icons">
+                menu
+            </i>
+        </button>
+        <a id="navTitle" class="navbar-brand" href="https://yourdomain.com/">
+            John Tharian
+        </a>
+        
+        <button type="button" class="nav-darkmode-toggle" id="darkModeToggleButton2">
+            <i class="material-icons" id="darkModeToggleIcon2">
+                dark_mode
+            </i>
+        </button>
+        
+    </div>
+</nav>
+<div class="single-column-header-container" id="pageHead"
+     v-bind:style="{ transform: 'translateZ(0px) translateY('+.3*scrollY+'px)', opacity: 1-navOpacity }">
+    <a href="https://yourdomain.com/">
+        <div class="single-column-header-title">John Tharian</div>
+        
+
+    </a>
+</div>
+
+            <div id="content">
+                <div id="streamContainer" class="stream-container">
+    <div class="post-list-container post-list-container-shadow">
+        <div class="post">
+            
+            
+            
+
+            <div class="post-head-wrapper-text-only"
+                
+            >
+                <div class="post-title">
+                    Image Search for Google Drive
+                    
+                    <div class="post-subtitle">
+                        A powerful semantic image search application that helps you find images in your Google Drive using natural language descriptions.
+                    </div>
+                    
+                    <div class="post-meta">
+                        
+
+                        
+
+                        
+                            <i class="material-icons">label</i>
+                            
+                                <a href="/tags/ai">AI</a>
+                                &nbsp;
+                            
+                                <a href="/tags/computer-vision">Computer Vision</a>
+                                &nbsp;
+                            
+                                <a href="/tags/google-drive-api">Google Drive API</a>
+                                &nbsp;
+                            
+                                <a href="/tags/node.js">Node.js</a>
+                                &nbsp;
+                            
+                                <a href="/tags/react">React</a>
+                                &nbsp;
+                            
+                                <a href="/tags/mongodb">MongoDB</a>
+                                &nbsp;
+                            
+                                <a href="/tags/python">Python</a>
+                                &nbsp;
+                            
+                                <a href="/tags/fastapi">FastAPI</a>
+                                &nbsp;
+                            
+                                <a href="/tags/clip">CLIP</a>
+                                &nbsp;
+                            
+                        
+                    </div>
+                </div>
+            </div>
+            
+            <div class="post-body-wrapper">
+                <div class="post-body" v-pre>
+                    <h2 id="overview">Overview</h2>
+<p>Image Search for Google Drive is a semantic image search application that helps users find images in their Google Drive using natural language descriptions. It was born out of a personal need to search through thousands of unorganized photos by content rather than filenames or tags.</p>
+<h2 id="-motivation">🎯 Motivation</h2>
+<p>This project was born out of a personal need. Like many people, I had accumulated thousands of images in my Google Drive over the years, especially from my high school days. As I switched between mobile devices, I kept backing up these images, but never took the time to organize them properly.</p>
+<p>The problem became clear when I wanted to find specific photos, I could remember the content and context of the images, but had no idea about the filenames or exact locations. Manually scrolling through years of photos was time consuming and frustrating.</p>
+<p>That&rsquo;s when I decided to build this, a way to search through my Google Drive images using natural language descriptions of what I remember about them. Now, instead of relying on filenames or tags, I can simply describe what I&rsquo;m looking for and find those memories instantly.</p>
+<h2 id="use-cases">Use Cases</h2>
+<h3 id="personal-image-library">Personal Image Library</h3>
+<ul>
+<li>Find specific photos using natural language descriptions</li>
+<li>Search for images when you remember the content but not the filename</li>
+<li>Organize and retrieve personal photo collections</li>
+</ul>
+<h3 id="creative-projects">Creative Projects</h3>
+<ul>
+<li>Quickly find reference images for design work</li>
+<li>Search for images based on visual style or content</li>
+<li>Manage and discover assets for creative projects</li>
+</ul>
+<h3 id="e-commerce--product-management">E-commerce &amp; Product Management</h3>
+<ul>
+<li>Search product images by visual attributes</li>
+<li>Find similar product images in your catalog</li>
+<li>Organize and retrieve product photos efficiently</li>
+</ul>
+<h3 id="research--education">Research &amp; Education</h3>
+<ul>
+<li>Search through image datasets using natural language</li>
+<li>Find visual examples for teaching materials</li>
+<li>Discover connections between different visual concepts</li>
+</ul>
+<h2 id="key-features">Key Features</h2>
+<ul>
+<li>🖼️ <strong>Semantic Image Search</strong>: Find images using natural language descriptions</li>
+<li>🤖 <strong>AI-Powered Understanding</strong>: Advanced visual understanding of image content</li>
+<li>🔍 <strong>Fast &amp; Accurate</strong>: Quick search results with relevant matches</li>
+<li>🔒 <strong>Secure</strong>: Google OAuth authentication for secure access</li>
+<li>📱 <strong>Responsive Design</strong>: Works seamlessly across all devices</li>
+</ul>
+<h2 id="technologies-used">Technologies Used</h2>
+<ul>
+<li><strong>Frontend</strong>: React, Material-UI, React Router</li>
+<li><strong>Backend</strong>:
+<ul>
+<li>Node.js with Express</li>
+<li>Python with FastAPI (Alternative)</li>
+</ul>
+</li>
+<li><strong>Database</strong>: MongoDB</li>
+<li><strong>AI/ML</strong>: CLIP/OpenAI CLIP for image-text similarity</li>
+<li><strong>Search</strong>: FAISS for efficient similarity search</li>
+<li><strong>Authentication</strong>: Google OAuth 2.0</li>
+<li><strong>Cloud Services</strong>: Google Drive API</li>
+</ul>
+<h2 id="how-it-works">How It Works</h2>
+<ol>
+<li><strong>Authentication</strong>: Users sign in with their Google account</li>
+<li><strong>Indexing</strong>: The app scans and indexes images from Google Drive</li>
+<li><strong>Search</strong>: Users describe what they&rsquo;re looking for in natural language</li>
+<li><strong>Results</strong>: The system returns visually similar images based on the description</li>
+</ol>
+<h3 id="system-architecture">System Architecture</h3>
+<div class="highlight"><div style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;">
+<table style="border-spacing:0;padding:0;margin:0;border:0;"><tr><td style="vertical-align:top;padding:0;margin:0;border:0;">
+<pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f"> 1
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f"> 2
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f"> 3
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f"> 4
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f"> 5
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f"> 6
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f"> 7
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f"> 8
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f"> 9
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">10
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">11
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">12
+</span></code></pre></td>
+<td style="vertical-align:top;padding:0;margin:0;border:0;;width:100%">
+<pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-fallback" data-lang="fallback"><span style="display:flex;"><span>┌─────────────────┐     ┌───────────────────┐     ┌──────────────────┐
+</span></span><span style="display:flex;"><span>│                 │     │                   │     │                  │
+</span></span><span style="display:flex;"><span>│  React          │◄───►│  Node.js/         │◄───►│  MongoDB         │
+</span></span><span style="display:flex;"><span>│  Frontend       │     │  FastAPI Backend  │     │  Database        │
+</span></span><span style="display:flex;"><span>│  (Material-UI)  │     │                   │     │  (Image Index)   │
+</span></span><span style="display:flex;"><span>└─────────────────┘     └─────────┬─────────┘     └──────────────────┘
+</span></span><span style="display:flex;"><span>                                  │
+</span></span><span style="display:flex;"><span>                                  ▼
+</span></span><span style="display:flex;"><span>                         ┌──────────────────┐
+</span></span><span style="display:flex;"><span>                         │ Google Drive API │
+</span></span><span style="display:flex;"><span>                         │  &amp; OAuth         │
+</span></span><span style="display:flex;"><span>                         └──────────────────┘
+</span></span></code></pre></td></tr></table>
+</div>
+</div><h2 id="challenges--solutions">Challenges &amp; Solutions</h2>
+<h3 id="challenge-1-efficient-image-indexing">Challenge 1: Efficient Image Indexing</h3>
+<p>Indexing thousands of images while maintaining performance was challenging. We implemented a background processing queue to handle large volumes of images without affecting the user experience.</p>
+<h3 id="challenge-2-accurate-semantic-search">Challenge 2: Accurate Semantic Search</h3>
+<p>Achieving accurate search results required fine-tuning the CLIP model and implementing a hybrid search approach that combines visual and textual features.</p>
+<h3 id="challenge-3-real-time-updates">Challenge 3: Real-time Updates</h3>
+<p>Keeping the search index updated with new Google Drive contents was solved using webhooks and periodic synchronization.</p>
+<h2 id="what-i-learned">What I Learned</h2>
+<ul>
+<li>Advanced usage of Google Drive API for content management</li>
+<li>Implementing semantic search with transformer-based models</li>
+<li>Building scalable microservices with Node.js and FastAPI</li>
+<li>Efficient image processing and feature extraction</li>
+<li>Security best practices for OAuth and API integrations</li>
+</ul>
+<h2 id="future-improvements">Future Improvements</h2>
+<ul>
+<li><input disabled="" type="checkbox"> Add support for video content search</li>
+<li><input disabled="" type="checkbox"> Implement collaborative search spaces for teams</li>
+<li><input disabled="" type="checkbox"> Add advanced filtering options (date range, file type, etc.)</li>
+<li><input disabled="" type="checkbox"> Develop a mobile app for on-the-go searching</li>
+<li><input disabled="" type="checkbox"> Add support for multiple cloud storage providers</li>
+</ul>
+<h2 id="getting-started">Getting Started</h2>
+<ol>
+<li>
+<p>Clone the repository:</p>
+<div class="highlight"><div style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;">
+<table style="border-spacing:0;padding:0;margin:0;border:0;"><tr><td style="vertical-align:top;padding:0;margin:0;border:0;">
+<pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">1
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">2
+</span></code></pre></td>
+<td style="vertical-align:top;padding:0;margin:0;border:0;;width:100%">
+<pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>git clone https://github.com/johntharian/search
+</span></span><span style="display:flex;"><span>cd search
+</span></span></code></pre></td></tr></table>
+</div>
+</div></li>
+<li>
+<p>Set up environment variables in both <code>client/</code> and <code>server/</code> directories.</p>
+</li>
+<li>
+<p>Install dependencies and start the development servers:</p>
+<div class="highlight"><div style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;">
+<table style="border-spacing:0;padding:0;margin:0;border:0;"><tr><td style="vertical-align:top;padding:0;margin:0;border:0;">
+<pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">1
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">2
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">3
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">4
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">5
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">6
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">7
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">8
+</span><span style="white-space:pre;-webkit-user-select:none;user-select:none;margin-right:0.4em;padding:0 0.4em 0 0.4em;color:#7f7f7f">9
+</span></code></pre></td>
+<td style="vertical-align:top;padding:0;margin:0;border:0;;width:100%">
+<pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span><span style="color:#75715e"># Frontend</span>
+</span></span><span style="display:flex;"><span>cd client
+</span></span><span style="display:flex;"><span>npm install
+</span></span><span style="display:flex;"><span>npm start
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#75715e"># Backend</span>
+</span></span><span style="display:flex;"><span>cd ../server
+</span></span><span style="display:flex;"><span>npm install
+</span></span><span style="display:flex;"><span>npm run dev
+</span></span></code></pre></td></tr></table>
+</div>
+</div></li>
+</ol>
+<p><a href="https://github.com/johntharian/search">View Project on GitHub</a></p>
+
+                    
+                    <HR width="100%" id="EOF">
+                    <p style="color:#777;">Last modified on 2023-10-11</p>
+                    
+                </div>
+            </div>
+            
+            
+            <nav class="post-pagination">
+                
+                <a class="newer-posts" href="/posts/about-me/">
+                    Previous<br>About Me
+                </a>
+                
+            
+                
+                <a class="older-posts" href="/projects/emotion-recognition-tinyml/">
+                    Next<br>🎭 Automatic Speech Emotion Recognition using TinyML (AERSUT)
+                </a>
+                
+            </nav>
+        </div>
+    </div>
+
+                    </div>
+            </div>
+<div id="sideContainer" class="side-container">
+    <a class="a-block nav-head " href="/">
+        <div class="nav-title">
+            John Tharian
+        </div>
+        
+    </a>
+
+    <div class="nav-link-list">
+        
+        
+            
+            <a class="a-block nav-link-item " href="/">
+                Home
+            </a>
+        
+            
+            <a class="a-block nav-link-item " href="/posts/about-me">
+                About
+            </a>
+        
+            
+            <a class="a-block nav-link-item active" href="/projects/">
+                Projects
+            </a>
+        
+            
+            <a class="a-block nav-link-item " href="/contact">
+                Contact
+            </a>
+        
+
+        
+        <div class="contact-section">
+            <div class="contact-title">Connect</div>
+            <div class="contact-links icons-only">
+                <a href="mailto:johntharian@gmail.com" class="contact-link" title="Email">
+                    <i class="fas fa-envelope fa-lg"></i>
+                </a>
+                <a href="https://linkedin.com/in/johntharian" target="_blank" rel="noopener" class="contact-link" title="LinkedIn">
+                    <i class="fab fa-linkedin fa-lg"></i>
+                </a>
+                <a href="https://github.com/johntharian" target="_blank" rel="noopener" class="contact-link" title="GitHub">
+                    <i class="fab fa-github fa-lg"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+        
+    </div>
+</div>
+
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<style>
+ 
+.contact-section {
+    margin-top: 2rem;
+    padding: 6rem 1rem;
+    border-top: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.contact-title {
+    font-size: 0.9rem;
+    font-weight: 600;
+    margin: 1rem 0;
+    color: #2c3e50;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    text-align: center;
+}
+
+.contact-links {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+}
+
+.icons-only {
+    flex-direction: row;
+    justify-content: center;
+    gap: 1.5rem;
+    margin-top: 0.5rem;
+}
+
+.icons-only .contact-link {
+    padding: 0.5rem;
+    margin: 0;
+    border-radius: 50%;
+    width: 2.5rem;
+    height: 2.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s ease;
+}
+
+.icons-only .contact-link:hover {
+    background-color: rgba(0, 0, 0, 0.05);
+    transform: translateY(-2px);
+}
+
+.contact-link {
+    display: flex;
+    align-items: center;
+    color: #4a5568;
+    text-decoration: none;
+    padding: 0.5rem 0.75rem;
+    border-radius: 4px;
+    transition: all 0.2s ease;
+}
+
+.contact-link:hover {
+    background-color: rgba(0, 0, 0, 0.05);
+    color: #2c3e50;
+    transform: translateX(3px);
+}
+
+.contact-link i {
+    width: 20px;
+    margin-right: 10px;
+    text-align: center;
+    color: #4a5568;
+}
+
+.contact-link span {
+    font-size: 0.9rem;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+ 
+@media (max-width: 768px) {
+    
+    .contact-section {
+        padding: 1rem 0.5rem;
+    }
+    
+    .contact-link {
+        padding: 0.4rem 0.5rem;
+    }
+    
+    .contact-link span {
+        font-size: 0.85rem;
+    }
+}
+</style>
+<div id="extraContainer" class="extra-container">
+    <div class="toc-wrapper">
+        
+
+        
+        <div class="toc">
+
+
+	<div class="toc-content">
+	
+		
+		
+		
+		<center>- CATALOG -</center>
+		
+		
+		<ul>
+			
+				
+				
+					
+						
+						
+						
+						
+							
+								
+									<ul>
+								
+							
+						
+						
+							<li>
+								<a href="#overview" class="nav-overview">
+									Overview
+								</a>
+							</li>
+						
+						
+					
+				
+			
+				
+				
+					
+						
+						
+						
+						
+						
+							<li>
+								<a href="#-motivation" class="nav--motivation">
+									🎯 Motivation
+								</a>
+							</li>
+						
+						
+					
+				
+			
+				
+				
+					
+						
+						
+						
+						
+						
+							<li>
+								<a href="#use-cases" class="nav-use-cases">
+									Use Cases
+								</a>
+							</li>
+						
+						
+					
+				
+			
+				
+				
+					
+						
+						
+						
+						
+							
+								
+									<ul>
+								
+							
+						
+						
+							<li>
+								<a href="#personal-image-library" class="nav-personal-image-library">
+									Personal Image Library
+								</a>
+							</li>
+						
+						
+					
+				
+			
+				
+				
+					
+						
+						
+						
+						
+						
+							<li>
+								<a href="#creative-projects" class="nav-creative-projects">
+									Creative Projects
+								</a>
+							</li>
+						
+						
+					
+				
+			
+				
+				
+					
+						
+						
+						
+						
+						
+							<li>
+								<a href="#e-commerce--product-management" class="nav-e-commerce--product-management">
+									E-commerce &amp; Product Management
+								</a>
+							</li>
+						
+						
+					
+				
+			
+				
+				
+					
+						
+						
+						
+						
+						
+							<li>
+								<a href="#research--education" class="nav-research--education">
+									Research &amp; Education
+								</a>
+							</li>
+						
+						
+					
+				
+			
+				
+				
+					
+						
+						
+						
+							
+								</ul>
+							
+						
+						
+						
+							<li>
+								<a href="#key-features" class="nav-key-features">
+									Key Features
+								</a>
+							</li>
+						
+						
+					
+				
+			
+				
+				
+					
+						
+						
+						
+						
+						
+							<li>
+								<a href="#technologies-used" class="nav-technologies-used">
+									Technologies Used
+								</a>
+							</li>
+						
+						
+					
+				
+			
+				
+				
+					
+						
+						
+						
+						
+						
+							<li>
+								<a href="#how-it-works" class="nav-how-it-works">
+									How It Works
+								</a>
+							</li>
+						
+						
+					
+				
+			
+				
+				
+					
+						
+						
+						
+						
+							
+								
+									<ul>
+								
+							
+						
+						
+							<li>
+								<a href="#system-architecture" class="nav-system-architecture">
+									System Architecture
+								</a>
+							</li>
+						
+						
+					
+				
+			
+				
+				
+					
+						
+						
+						
+							
+								</ul>
+							
+						
+						
+						
+							<li>
+								<a href="#challenges--solutions" class="nav-challenges--solutions">
+									Challenges &amp; Solutions
+								</a>
+							</li>
+						
+						
+					
+				
+			
+				
+				
+					
+						
+						
+						
+						
+							
+								
+									<ul>
+								
+							
+						
+						
+							<li>
+								<a href="#challenge-1-efficient-image-indexing" class="nav-challenge-1-efficient-image-indexing">
+									Challenge 1: Efficient Image Indexing
+								</a>
+							</li>
+						
+						
+					
+				
+			
+				
+				
+					
+						
+						
+						
+						
+						
+							<li>
+								<a href="#challenge-2-accurate-semantic-search" class="nav-challenge-2-accurate-semantic-search">
+									Challenge 2: Accurate Semantic Search
+								</a>
+							</li>
+						
+						
+					
+				
+			
+				
+				
+					
+						
+						
+						
+						
+						
+							<li>
+								<a href="#challenge-3-real-time-updates" class="nav-challenge-3-real-time-updates">
+									Challenge 3: Real-time Updates
+								</a>
+							</li>
+						
+						
+					
+				
+			
+				
+				
+					
+						
+						
+						
+							
+								</ul>
+							
+						
+						
+						
+							<li>
+								<a href="#what-i-learned" class="nav-what-i-learned">
+									What I Learned
+								</a>
+							</li>
+						
+						
+					
+				
+			
+				
+				
+					
+						
+						
+						
+						
+						
+							<li>
+								<a href="#future-improvements" class="nav-future-improvements">
+									Future Improvements
+								</a>
+							</li>
+						
+						
+					
+				
+			
+				
+				
+					
+						
+						
+						
+						
+						
+							<li>
+								<a href="#getting-started" class="nav-getting-started">
+									Getting Started
+								</a>
+							</li>
+						
+						
+					
+				
+			
+		</ul>
+	</div>
+
+</div>
+        
+    </div>
+    <div class="pagination">
+        <a id="globalBackToTop" class="pagination-action animated-visibility" href="#top"
+            :class="{ invisible: scrollY == 0 }">
+            <i class="material-icons pagination-action-icon">
+                keyboard_arrow_up
+            </i>
+        </a>
+        
+        <a type="button" class="pagination-action" id="darkModeToggleButton">
+            <span class="material-icons pagination-action-icon" id="darkModeToggleIcon">
+                dark_mode
+            </span>
+        </a>
+        
+        
+    </div>
+</div>
+
+<div id="single-column-footer"></div>
+            </div>
+    
+    <script src="/js/journal.js"></script></body>
+</html>

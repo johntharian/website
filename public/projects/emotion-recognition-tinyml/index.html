@@ -1,0 +1,1411 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<title>🎭 Automatic Speech Emotion Recognition using TinyML (AERSUT)</title>
+
+
+
+
+<meta charset="utf-8">
+<meta name="X-UA-Compatible" content="IE=edge">
+<meta name="google-site-verification" content="">
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=5, user-scalable=5" name="viewport">
+<meta content="telephone=no" name="format-detection">
+<meta name="description" content="A TinyML-powered system for real-time emotion recognition from speech, optimized for edge devices">
+<meta name="renderer" content="webkit">
+<meta name="theme-color" content="#ffffff">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+
+
+
+
+
+
+      <script src="/js/toc.js"></script>
+    
+    <link type="text/css" rel="stylesheet" href="/vendor/css/bootstrap.min.css">
+
+<link rel="stylesheet" href="/scss/dark-mode.min.07d720a30de74d751acd032cc3eece0e00f42fb96f56d19e1f852b5e8ae18441.css" integrity="sha256-B9cgow3nTXUazQMsw&#43;7ODgD0L7lvVtGeH4UrXorhhEE=" media="screen">
+
+
+<link rel="stylesheet"
+          href="https://fonts.googleapis.com/css?family=Material+Icons">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</head>
+<body>
+    	<div id="app"><div class="single-column-drawer-container" id="drawer"
+     v-bind:class="{ 'single-column-drawer-container-active': isDrawerOpen }">
+    <div class="drawer-content">
+        <div class="drawer-menu">
+            
+            
+            
+                
+                
+                
+                    
+                
+                
+                
+                <a class="a-block drawer-menu-item active" href="/">
+                    Home
+                </a>
+                
+            
+                
+                
+                
+                
+                
+                <a class="a-block drawer-menu-item false" href="/posts/about-me">
+                    About
+                </a>
+                
+            
+                
+                
+                
+                    
+                
+                
+                
+                <a class="a-block drawer-menu-item active" href="/projects/">
+                    Projects
+                </a>
+                
+            
+                
+                
+                
+                
+                
+                <a class="a-block drawer-menu-item false" href="/contact">
+                    Contact
+                </a>
+                
+            
+            
+            <div class="toc">
+
+
+	<div class="toc-content">
+	
+		
+		
+		
+		<center>- CATALOG -</center>
+		
+		
+		<ul>
+			
+				
+				
+					
+						
+						
+						
+						
+							
+								
+									<ul>
+								
+							
+						
+						
+							<li>
+								<a href="#overview" class="nav-overview">
+									Overview
+								</a>
+							</li>
+						
+						
+					
+				
+			
+				
+				
+					
+						
+						
+						
+						
+						
+							<li>
+								<a href="#-key-features" class="nav--key-features">
+									🔑 Key Features
+								</a>
+							</li>
+						
+						
+					
+				
+			
+				
+				
+					
+						
+						
+						
+						
+						
+							<li>
+								<a href="#-system-architecture" class="nav--system-architecture">
+									🏗️ System Architecture
+								</a>
+							</li>
+						
+						
+					
+				
+			
+				
+				
+					
+						
+						
+						
+						
+							
+								
+									<ul>
+								
+							
+						
+						
+							<li>
+								<a href="#1-feature-extraction-pipeline" class="nav-1-feature-extraction-pipeline">
+									1. Feature Extraction Pipeline
+								</a>
+							</li>
+						
+						
+					
+				
+			
+				
+				
+					
+						
+						
+						
+						
+							
+								
+									<ul>
+								
+							
+						
+						
+							<li>
+								<a href="#a-mel-spectrograms" class="nav-a-mel-spectrograms">
+									A. Mel Spectrograms
+								</a>
+							</li>
+						
+						
+					
+				
+			
+				
+				
+					
+						
+						
+						
+						
+						
+							<li>
+								<a href="#b-mel-frequency-cepstral-coefficients-mfccs" class="nav-b-mel-frequency-cepstral-coefficients-mfccs">
+									B. Mel Frequency Cepstral Coefficients (MFCCs)
+								</a>
+							</li>
+						
+						
+					
+				
+			
+				
+				
+					
+						
+						
+						
+						
+						
+							<li>
+								<a href="#c-additional-features" class="nav-c-additional-features">
+									C. Additional Features
+								</a>
+							</li>
+						
+						
+					
+				
+			
+				
+				
+					
+						
+						
+						
+							
+								</ul>
+							
+						
+						
+						
+							<li>
+								<a href="#2-model-architectures" class="nav-2-model-architectures">
+									2. Model Architectures
+								</a>
+							</li>
+						
+						
+					
+				
+			
+				
+				
+					
+						
+						
+						
+						
+							
+								
+									<ul>
+								
+							
+						
+						
+							<li>
+								<a href="#a-cnn-model" class="nav-a-cnn-model">
+									A. CNN Model
+								</a>
+							</li>
+						
+						
+					
+				
+			
+				
+				
+					
+						
+						
+						
+						
+						
+							<li>
+								<a href="#b-cnn-lstm-model" class="nav-b-cnn-lstm-model">
+									B. CNN-LSTM Model
+								</a>
+							</li>
+						
+						
+					
+				
+			
+				
+				
+					
+						
+						
+						
+							
+								</ul>
+							
+								</ul>
+							
+						
+						
+						
+							<li>
+								<a href="#-performance-comparison" class="nav--performance-comparison">
+									📊 Performance Comparison
+								</a>
+							</li>
+						
+						
+					
+				
+			
+				
+				
+					
+						
+						
+						
+						
+						
+							<li>
+								<a href="#-technical-implementation" class="nav--technical-implementation">
+									🛠️ Technical Implementation
+								</a>
+							</li>
+						
+						
+					
+				
+			
+				
+				
+					
+						
+						
+						
+						
+							
+								
+									<ul>
+								
+							
+						
+						
+							<li>
+								<a href="#data-augmentation" class="nav-data-augmentation">
+									Data Augmentation
+								</a>
+							</li>
+						
+						
+					
+				
+			
+				
+				
+					
+						
+						
+						
+						
+						
+							<li>
+								<a href="#tinyml-deployment" class="nav-tinyml-deployment">
+									TinyML Deployment
+								</a>
+							</li>
+						
+						
+					
+				
+			
+				
+				
+					
+						
+						
+						
+							
+								</ul>
+							
+						
+						
+						
+							<li>
+								<a href="#-dataset" class="nav--dataset">
+									📚 Dataset
+								</a>
+							</li>
+						
+						
+					
+				
+			
+				
+				
+					
+						
+						
+						
+						
+							
+								
+									<ul>
+								
+							
+						
+						
+							<li>
+								<a href="#1-ravdess-ryerson-audio-visual-database" class="nav-1-ravdess-ryerson-audio-visual-database">
+									1. RAVDESS (Ryerson Audio-Visual Database)
+								</a>
+							</li>
+						
+						
+					
+				
+			
+				
+				
+					
+						
+						
+						
+						
+						
+							<li>
+								<a href="#2-crema-d-crowd-sourced-emotional-multimodal-actors-dataset" class="nav-2-crema-d-crowd-sourced-emotional-multimodal-actors-dataset">
+									2. CREMA-D (Crowd-sourced Emotional Multimodal Actors Dataset)
+								</a>
+							</li>
+						
+						
+					
+				
+			
+				
+				
+					
+						
+						
+						
+							
+								</ul>
+							
+						
+						
+						
+							<li>
+								<a href="#challenges--solutions" class="nav-challenges--solutions">
+									Challenges &amp; Solutions
+								</a>
+							</li>
+						
+						
+					
+				
+			
+				
+				
+					
+						
+						
+						
+						
+						
+							<li>
+								<a href="#what-i-learned" class="nav-what-i-learned">
+									What I Learned
+								</a>
+							</li>
+						
+						
+					
+				
+			
+				
+				
+					
+						
+						
+						
+						
+						
+							<li>
+								<a href="#future-improvements" class="nav-future-improvements">
+									Future Improvements
+								</a>
+							</li>
+						
+						
+					
+				
+			
+		</ul>
+	</div>
+
+</div>
+            
+        </div>
+    </div>
+</div>
+<transition name="fade">
+    <div id="drawer-mask" v-bind:class="{ 'single-column-drawer-mask': mounted }" v-if="isDrawerOpen" v-on:click="toggleDrawer"></div>
+</transition>
+<nav id="navBar" class="navbar sticky-top navbar-light single-column-nav-container">
+    <div id="navBackground" class="nav-background"></div>
+    <div class="container container-narrow nav-content">
+        <button id="nav_dropdown_btn" class="nav-dropdown-toggle" type="button" v-on:click="toggleDrawer">
+            <i class="material-icons">
+                menu
+            </i>
+        </button>
+        <a id="navTitle" class="navbar-brand" href="https://yourdomain.com/">
+            John Tharian
+        </a>
+        
+        <button type="button" class="nav-darkmode-toggle" id="darkModeToggleButton2">
+            <i class="material-icons" id="darkModeToggleIcon2">
+                dark_mode
+            </i>
+        </button>
+        
+    </div>
+</nav>
+<div class="single-column-header-container" id="pageHead"
+     v-bind:style="{ transform: 'translateZ(0px) translateY('+.3*scrollY+'px)', opacity: 1-navOpacity }">
+    <a href="https://yourdomain.com/">
+        <div class="single-column-header-title">John Tharian</div>
+        
+
+    </a>
+</div>
+
+            <div id="content">
+                <div id="streamContainer" class="stream-container">
+    <div class="post-list-container post-list-container-shadow">
+        <div class="post">
+            
+            
+            
+
+            <div class="post-head-wrapper-text-only"
+                
+            >
+                <div class="post-title">
+                    🎭 Automatic Speech Emotion Recognition using TinyML (AERSUT)
+                    
+                    <div class="post-subtitle">
+                        A TinyML-powered system for real-time emotion recognition from speech, optimized for edge devices
+                    </div>
+                    
+                    <div class="post-meta">
+                        
+
+                        
+
+                        
+                            <i class="material-icons">label</i>
+                            
+                                <a href="/tags/tinyml">tinyml</a>
+                                &nbsp;
+                            
+                                <a href="/tags/speech-processing">speech-processing</a>
+                                &nbsp;
+                            
+                                <a href="/tags/machine-learning">machine-learning</a>
+                                &nbsp;
+                            
+                                <a href="/tags/python">python</a>
+                                &nbsp;
+                            
+                                <a href="/tags/tensorflow">tensorflow</a>
+                                &nbsp;
+                            
+                                <a href="/tags/audio-analysis">audio-analysis</a>
+                                &nbsp;
+                            
+                                <a href="/tags/edge-computing">edge-computing</a>
+                                &nbsp;
+                            
+                                <a href="/tags/deep-learning">deep-learning</a>
+                                &nbsp;
+                            
+                        
+                    </div>
+                </div>
+            </div>
+            
+            <div class="post-body-wrapper">
+                <div class="post-body" v-pre>
+                    <p><a href="https://opensource.org/licenses/MIT"><img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="License: MIT"></a>
+<a href="https://www.python.org/downloads/"><img src="https://img.shields.io/badge/python-3.8+-blue.svg" alt="Python 3.8+"></a></p>
+<h2 id="overview">Overview</h2>
+<p>AERSUT (Automatic Emotion Recognition System Using TinyML) is an advanced system that detects and analyzes emotions from speech signals using TinyML. The system classifies emotions into eight categories: surprise, neutral, disgust, fear, sad, calm, happy, and anger. The implementation focuses on running efficiently on resource-constrained devices while maintaining high accuracy.</p>
+<h2 id="-key-features">🔑 Key Features</h2>
+<ul>
+<li><strong>Multi-emotion Classification</strong>: Detects 8 distinct emotional states from speech</li>
+<li><strong>Advanced Feature Extraction</strong>: Utilizes MFCCs, Mel-spectrograms, ZCR, and RMS Energy</li>
+<li><strong>Data Augmentation</strong>: Implements noise addition, time stretching, and signal shifting</li>
+<li><strong>TinyML Integration</strong>: Optimized for deployment on resource-constrained devices</li>
+<li><strong>Dual-Model Approach</strong>: Implements both CNN and CNN-LSTM architectures</li>
+<li><strong>High Accuracy</strong>: Achieves up to 72% test accuracy on combined datasets</li>
+</ul>
+<h2 id="-system-architecture">🏗️ System Architecture</h2>
+<h3 id="1-feature-extraction-pipeline">1. Feature Extraction Pipeline</h3>
+<h4 id="a-mel-spectrograms">A. Mel Spectrograms</h4>
+<ul>
+<li>Visual representation of speech&rsquo;s temporal and spectral changes</li>
+<li>Captures rich emotional features</li>
+<li>Provides 2D feature maps for CNN processing</li>
+</ul>
+<h4 id="b-mel-frequency-cepstral-coefficients-mfccs">B. Mel Frequency Cepstral Coefficients (MFCCs)</h4>
+<ul>
+<li>13 coefficients extracted per frame</li>
+<li>Mel-scale transformation for human-like frequency perception</li>
+<li>DCT for decorrelation of filter bank energies</li>
+</ul>
+<h4 id="c-additional-features">C. Additional Features</h4>
+<ul>
+<li><strong>Zero Crossing Rate</strong>: Measures signal noisiness and periodicity</li>
+<li><strong>Root Mean Squared Energy</strong>: Represents signal power over time</li>
+</ul>
+<h3 id="2-model-architectures">2. Model Architectures</h3>
+<h4 id="a-cnn-model">A. CNN Model</h4>
+<ul>
+<li><strong>Input</strong>: MFCC features (13 coefficients × 130 frames)</li>
+<li><strong>Convolutional Blocks</strong>: Multiple Conv1D layers with BatchNorm and ReLU</li>
+<li><strong>Classification Head</strong>: Dense layers with Dropout for regularization</li>
+</ul>
+<h4 id="b-cnn-lstm-model">B. CNN-LSTM Model</h4>
+<ul>
+<li>Combines CNN for feature extraction with LSTM for temporal modeling</li>
+<li><strong>Training</strong>: 120 epochs with learning rate 0.00001</li>
+<li><strong>Performance</strong>: 96% training accuracy, 72% test accuracy</li>
+</ul>
+<h2 id="-performance-comparison">📊 Performance Comparison</h2>
+<table>
+  <thead>
+      <tr>
+          <th>Model</th>
+          <th>Training Accuracy</th>
+          <th>Test Accuracy</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>CNN</td>
+          <td>99%</td>
+          <td>67%</td>
+      </tr>
+      <tr>
+          <td>CNN-LSTM</td>
+          <td>96%</td>
+          <td>72%</td>
+      </tr>
+  </tbody>
+</table>
+<h2 id="-technical-implementation">🛠️ Technical Implementation</h2>
+<h3 id="data-augmentation">Data Augmentation</h3>
+<ul>
+<li><strong>Noise Injection</strong>: Adding Gaussian noise to audio signals</li>
+<li><strong>Time Stretching</strong>: ±20% variation in speech rate</li>
+<li><strong>Pitch Shifting</strong>: Modulating pitch by ±3 semitones</li>
+<li><strong>Time Shifting</strong>: Randomly shifting audio in time</li>
+</ul>
+<h3 id="tinyml-deployment">TinyML Deployment</h3>
+<ul>
+<li>Optimized for edge deployment using TensorFlow Lite</li>
+<li>Real-time emotion classification on resource-constrained devices</li>
+<li>Efficient inference with minimal memory footprint</li>
+</ul>
+<h2 id="-dataset">📚 Dataset</h2>
+<p>The system uses a combination of two benchmark datasets:</p>
+<h3 id="1-ravdess-ryerson-audio-visual-database">1. RAVDESS (Ryerson Audio-Visual Database)</h3>
+<ul>
+<li>1,440 speech samples</li>
+<li>8 emotional states</li>
+<li>24 professional actors</li>
+</ul>
+<h3 id="2-crema-d-crowd-sourced-emotional-multimodal-actors-dataset">2. CREMA-D (Crowd-sourced Emotional Multimodal Actors Dataset)</h3>
+<ul>
+<li>7,442 audio clips</li>
+<li>91 actors with diverse demographics</li>
+<li>6 emotional states</li>
+</ul>
+<h2 id="challenges--solutions">Challenges &amp; Solutions</h2>
+<ol>
+<li>
+<p><strong>Challenge</strong>: Model size was too large for edge devices</p>
+<ul>
+<li><strong>Solution</strong>: Implemented model quantization and pruning techniques</li>
+</ul>
+</li>
+<li>
+<p><strong>Challenge</strong>: Limited training data for certain emotion classes</p>
+<ul>
+<li><strong>Solution</strong>: Used data augmentation and class weighting</li>
+</ul>
+</li>
+<li>
+<p><strong>Challenge</strong>: Real-time performance on edge devices</p>
+<ul>
+<li><strong>Solution</strong>: Optimized model architecture and used TensorFlow Lite delegates</li>
+</ul>
+</li>
+</ol>
+<h2 id="what-i-learned">What I Learned</h2>
+<ul>
+<li>Techniques for optimizing deep learning models for edge devices</li>
+<li>The importance of model quantization and pruning in TinyML</li>
+<li>How to handle class imbalance in emotion recognition datasets</li>
+<li>Best practices for deploying ML models on resource-constrained devices</li>
+</ul>
+<h2 id="future-improvements">Future Improvements</h2>
+<ul>
+<li>Implement face detection to focus only on facial regions</li>
+<li>Add support for more nuanced emotion categories</li>
+<li>Optimize for lower-power microcontrollers (e.g., ESP32)</li>
+<li>Create a web interface for remote monitoring</li>
+<li>Implement continuous learning to improve model accuracy over time</li>
+</ul>
+
+                    
+                    <HR width="100%" id="EOF">
+                    <p style="color:#777;">Last modified on 2022-10-13</p>
+                    
+                </div>
+            </div>
+            
+            
+            <nav class="post-pagination">
+                
+                <a class="newer-posts" href="/projects/image-search-google-drive/">
+                    Previous<br>Image Search for Google Drive
+                </a>
+                
+            
+                
+                <a class="older-posts" href="/projects/lori-emergency-communication/">
+                    Next<br>🌍 LoRi - LoRa Based Emergency Communication System
+                </a>
+                
+            </nav>
+        </div>
+    </div>
+
+                    </div>
+            </div>
+<div id="sideContainer" class="side-container">
+    <a class="a-block nav-head " href="/">
+        <div class="nav-title">
+            John Tharian
+        </div>
+        
+    </a>
+
+    <div class="nav-link-list">
+        
+        
+            
+            <a class="a-block nav-link-item " href="/">
+                Home
+            </a>
+        
+            
+            <a class="a-block nav-link-item " href="/posts/about-me">
+                About
+            </a>
+        
+            
+            <a class="a-block nav-link-item active" href="/projects/">
+                Projects
+            </a>
+        
+            
+            <a class="a-block nav-link-item " href="/contact">
+                Contact
+            </a>
+        
+
+        
+        <div class="contact-section">
+            <div class="contact-title">Connect</div>
+            <div class="contact-links icons-only">
+                <a href="mailto:johntharian@gmail.com" class="contact-link" title="Email">
+                    <i class="fas fa-envelope fa-lg"></i>
+                </a>
+                <a href="https://linkedin.com/in/johntharian" target="_blank" rel="noopener" class="contact-link" title="LinkedIn">
+                    <i class="fab fa-linkedin fa-lg"></i>
+                </a>
+                <a href="https://github.com/johntharian" target="_blank" rel="noopener" class="contact-link" title="GitHub">
+                    <i class="fab fa-github fa-lg"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+        
+    </div>
+</div>
+
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<style>
+ 
+.contact-section {
+    margin-top: 2rem;
+    padding: 6rem 1rem;
+    border-top: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.contact-title {
+    font-size: 0.9rem;
+    font-weight: 600;
+    margin: 1rem 0;
+    color: #2c3e50;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    text-align: center;
+}
+
+.contact-links {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+}
+
+.icons-only {
+    flex-direction: row;
+    justify-content: center;
+    gap: 1.5rem;
+    margin-top: 0.5rem;
+}
+
+.icons-only .contact-link {
+    padding: 0.5rem;
+    margin: 0;
+    border-radius: 50%;
+    width: 2.5rem;
+    height: 2.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s ease;
+}
+
+.icons-only .contact-link:hover {
+    background-color: rgba(0, 0, 0, 0.05);
+    transform: translateY(-2px);
+}
+
+.contact-link {
+    display: flex;
+    align-items: center;
+    color: #4a5568;
+    text-decoration: none;
+    padding: 0.5rem 0.75rem;
+    border-radius: 4px;
+    transition: all 0.2s ease;
+}
+
+.contact-link:hover {
+    background-color: rgba(0, 0, 0, 0.05);
+    color: #2c3e50;
+    transform: translateX(3px);
+}
+
+.contact-link i {
+    width: 20px;
+    margin-right: 10px;
+    text-align: center;
+    color: #4a5568;
+}
+
+.contact-link span {
+    font-size: 0.9rem;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+ 
+@media (max-width: 768px) {
+    
+    .contact-section {
+        padding: 1rem 0.5rem;
+    }
+    
+    .contact-link {
+        padding: 0.4rem 0.5rem;
+    }
+    
+    .contact-link span {
+        font-size: 0.85rem;
+    }
+}
+</style>
+<div id="extraContainer" class="extra-container">
+    <div class="toc-wrapper">
+        
+
+        
+        <div class="toc">
+
+
+	<div class="toc-content">
+	
+		
+		
+		
+		<center>- CATALOG -</center>
+		
+		
+		<ul>
+			
+				
+				
+					
+						
+						
+						
+						
+							
+								
+									<ul>
+								
+							
+						
+						
+							<li>
+								<a href="#overview" class="nav-overview">
+									Overview
+								</a>
+							</li>
+						
+						
+					
+				
+			
+				
+				
+					
+						
+						
+						
+						
+						
+							<li>
+								<a href="#-key-features" class="nav--key-features">
+									🔑 Key Features
+								</a>
+							</li>
+						
+						
+					
+				
+			
+				
+				
+					
+						
+						
+						
+						
+						
+							<li>
+								<a href="#-system-architecture" class="nav--system-architecture">
+									🏗️ System Architecture
+								</a>
+							</li>
+						
+						
+					
+				
+			
+				
+				
+					
+						
+						
+						
+						
+							
+								
+									<ul>
+								
+							
+						
+						
+							<li>
+								<a href="#1-feature-extraction-pipeline" class="nav-1-feature-extraction-pipeline">
+									1. Feature Extraction Pipeline
+								</a>
+							</li>
+						
+						
+					
+				
+			
+				
+				
+					
+						
+						
+						
+						
+							
+								
+									<ul>
+								
+							
+						
+						
+							<li>
+								<a href="#a-mel-spectrograms" class="nav-a-mel-spectrograms">
+									A. Mel Spectrograms
+								</a>
+							</li>
+						
+						
+					
+				
+			
+				
+				
+					
+						
+						
+						
+						
+						
+							<li>
+								<a href="#b-mel-frequency-cepstral-coefficients-mfccs" class="nav-b-mel-frequency-cepstral-coefficients-mfccs">
+									B. Mel Frequency Cepstral Coefficients (MFCCs)
+								</a>
+							</li>
+						
+						
+					
+				
+			
+				
+				
+					
+						
+						
+						
+						
+						
+							<li>
+								<a href="#c-additional-features" class="nav-c-additional-features">
+									C. Additional Features
+								</a>
+							</li>
+						
+						
+					
+				
+			
+				
+				
+					
+						
+						
+						
+							
+								</ul>
+							
+						
+						
+						
+							<li>
+								<a href="#2-model-architectures" class="nav-2-model-architectures">
+									2. Model Architectures
+								</a>
+							</li>
+						
+						
+					
+				
+			
+				
+				
+					
+						
+						
+						
+						
+							
+								
+									<ul>
+								
+							
+						
+						
+							<li>
+								<a href="#a-cnn-model" class="nav-a-cnn-model">
+									A. CNN Model
+								</a>
+							</li>
+						
+						
+					
+				
+			
+				
+				
+					
+						
+						
+						
+						
+						
+							<li>
+								<a href="#b-cnn-lstm-model" class="nav-b-cnn-lstm-model">
+									B. CNN-LSTM Model
+								</a>
+							</li>
+						
+						
+					
+				
+			
+				
+				
+					
+						
+						
+						
+							
+								</ul>
+							
+								</ul>
+							
+						
+						
+						
+							<li>
+								<a href="#-performance-comparison" class="nav--performance-comparison">
+									📊 Performance Comparison
+								</a>
+							</li>
+						
+						
+					
+				
+			
+				
+				
+					
+						
+						
+						
+						
+						
+							<li>
+								<a href="#-technical-implementation" class="nav--technical-implementation">
+									🛠️ Technical Implementation
+								</a>
+							</li>
+						
+						
+					
+				
+			
+				
+				
+					
+						
+						
+						
+						
+							
+								
+									<ul>
+								
+							
+						
+						
+							<li>
+								<a href="#data-augmentation" class="nav-data-augmentation">
+									Data Augmentation
+								</a>
+							</li>
+						
+						
+					
+				
+			
+				
+				
+					
+						
+						
+						
+						
+						
+							<li>
+								<a href="#tinyml-deployment" class="nav-tinyml-deployment">
+									TinyML Deployment
+								</a>
+							</li>
+						
+						
+					
+				
+			
+				
+				
+					
+						
+						
+						
+							
+								</ul>
+							
+						
+						
+						
+							<li>
+								<a href="#-dataset" class="nav--dataset">
+									📚 Dataset
+								</a>
+							</li>
+						
+						
+					
+				
+			
+				
+				
+					
+						
+						
+						
+						
+							
+								
+									<ul>
+								
+							
+						
+						
+							<li>
+								<a href="#1-ravdess-ryerson-audio-visual-database" class="nav-1-ravdess-ryerson-audio-visual-database">
+									1. RAVDESS (Ryerson Audio-Visual Database)
+								</a>
+							</li>
+						
+						
+					
+				
+			
+				
+				
+					
+						
+						
+						
+						
+						
+							<li>
+								<a href="#2-crema-d-crowd-sourced-emotional-multimodal-actors-dataset" class="nav-2-crema-d-crowd-sourced-emotional-multimodal-actors-dataset">
+									2. CREMA-D (Crowd-sourced Emotional Multimodal Actors Dataset)
+								</a>
+							</li>
+						
+						
+					
+				
+			
+				
+				
+					
+						
+						
+						
+							
+								</ul>
+							
+						
+						
+						
+							<li>
+								<a href="#challenges--solutions" class="nav-challenges--solutions">
+									Challenges &amp; Solutions
+								</a>
+							</li>
+						
+						
+					
+				
+			
+				
+				
+					
+						
+						
+						
+						
+						
+							<li>
+								<a href="#what-i-learned" class="nav-what-i-learned">
+									What I Learned
+								</a>
+							</li>
+						
+						
+					
+				
+			
+				
+				
+					
+						
+						
+						
+						
+						
+							<li>
+								<a href="#future-improvements" class="nav-future-improvements">
+									Future Improvements
+								</a>
+							</li>
+						
+						
+					
+				
+			
+		</ul>
+	</div>
+
+</div>
+        
+    </div>
+    <div class="pagination">
+        <a id="globalBackToTop" class="pagination-action animated-visibility" href="#top"
+            :class="{ invisible: scrollY == 0 }">
+            <i class="material-icons pagination-action-icon">
+                keyboard_arrow_up
+            </i>
+        </a>
+        
+        <a type="button" class="pagination-action" id="darkModeToggleButton">
+            <span class="material-icons pagination-action-icon" id="darkModeToggleIcon">
+                dark_mode
+            </span>
+        </a>
+        
+        
+    </div>
+</div>
+
+<div id="single-column-footer"></div>
+            </div>
+    
+    <script src="/js/journal.js"></script></body>
+</html>
