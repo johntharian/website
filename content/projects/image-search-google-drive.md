@@ -14,7 +14,7 @@ tags:
   - "Python"
   - "FastAPI"
   - "CLIP"
-cover: "/Users/john/Files/john/website/static/images/projects/search.jpg"
+cover: "https://unsplash.com/photos/magnifying-glass-on-white-table-afW1hht0NSs"
 repo: "https://github.com/johntharian/search"
 ---
 
@@ -68,7 +68,7 @@ That's when I decided to build this, a way to search through my Google Drive ima
   - Python with FastAPI (Alternative)
 - **Database**: MongoDB
 - **AI/ML**: CLIP/OpenAI CLIP for image-text similarity
-- **Search**: FAISS for efficient similarity search
+- **Search**: Pinecone for efficient similarity search
 - **Authentication**: Google OAuth 2.0
 - **Cloud Services**: Google Drive API
 
